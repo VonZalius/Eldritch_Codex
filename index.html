@@ -396,9 +396,7 @@ a.ref:hover{background:var(--accent-soft);}
 .sheet-bar button:hover:not(:disabled), .sheet-bar select:hover{border-color:var(--accent-2);}
 .sheet-bar button:disabled{opacity:.4; cursor:default;}
 .sheet-bar button.confirm{background:var(--danger); color:#fff; border-color:var(--danger);}
-.sheet-sep{width:1px; height:22px; background:var(--border);}
-.sheet-help{text-align:center; color:var(--text-dim); font-size:.86rem; margin:0 0 12px;}
-.sheet-status{color:var(--text-dim); font-size:.8rem; min-width:7.5em;}
+.sheet-status{color:var(--text-dim); text-align:center; line-height:1.4; min-height:1.4em; margin:0 0 8px;}
 .sheet-status.bad{color:var(--danger); font-weight:700;}
 .sheet-book{display:flex; justify-content:center; margin-bottom:12px;}
 .sheet-page{
@@ -462,12 +460,13 @@ button,input,select{font-family:var(--sans); font-variant-numeric:lining-nums;}
   color:var(--text); max-width:1280px; margin:0 auto; background:#291a10; border:none; border-bottom:2px solid #b98a3e;
   box-shadow:0 5px 18px rgba(0,0,0,.45); border-radius:6px 6px 0 0;
 }
+.search-input{padding-left:12px;}
 .search-input::placeholder{color:var(--text-dim); opacity:1;}
 .brand{display:none;}
 .topbar-row{border-bottom-color:#4a3321;}
 .search-input,.fav-tab-btn{font-size:1rem;}
-.theme-toggle{font-family:var(--sans); font-size:.95rem;}
-.version-tag{font-size:.82rem; opacity:1; line-height:1.2;}
+.theme-toggle{font-family:var(--sans); font-size:.95rem; margin-left:auto;}
+.version-tag{font-size:.82rem; opacity:1; line-height:1.2; margin-left:0;}
 .chapter-nav{justify-content:center; gap:2px 0; padding:6px 4px;}
 .toc-chap-btn{font-family:var(--serif); font-size:1.18rem; font-weight:500; padding:4px 8px;}
 .toc-chap-num{font-family:var(--sans); font-size:.88rem; color:inherit; opacity:.8;}
@@ -515,14 +514,16 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 :focus-visible{outline:2px solid var(--accent-2); outline-offset:2px;}
 
 .sheet-bar button,.sheet-bar select{font-size:1rem;}
-.sheet-help{font-size:1.05rem;} .sheet-status{font-size:.98rem;}
+.sheet-status{font-size:.98rem;}
 .sheet-page{box-shadow:0 8px 26px rgba(50,28,10,.42);}
 .sheet-page:first-child{border-radius:6px 0 0 6px;} .sheet-page:last-child{border-radius:0 6px 6px 0;} .sheet-page:only-child{border-radius:6px;}
 
 @media (max-width:860px){
   .hero{padding:16px 12px 12px;}
   .topbar{border-radius:0;}
-  .theme-toggle{order:1;} .version-tag{order:2;} .sheet-sep{display:none;}
+  .version-tag{order:1; margin-left:0; text-align:left;} .theme-toggle{order:2;}
+  .sheet-bar{gap:5px;} .sheet-bar button{padding:7px 7px; font-size:.94rem;}
+  .sheet-nav{flex-wrap:nowrap;} .sheet-nav button span{display:none;} .sheet-nav select{flex:1; min-width:0;}
   .main-content{padding:24px 16px 40px;}
   .main-content.wide{padding:24px 10px 40px;}
   .main-content.wide .chapter-title{margin-left:6px;}
@@ -541,16 +542,15 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
     <div class="topbar-row">
       <div class="brand">Codex Eldritch<small>Livret de règles interactif</small></div>
       <div class="search-wrap">
-        <span class="search-icon">🔍</span>
         <input type="text" class="search-input" id="tocSearch" placeholder="Rechercher..." autocomplete="off">
         <div class="search-results" id="searchResults"></div>
       </div>
-      <button class="fav-tab-btn" id="sheetTabBtn" data-target="ch-feuille">📜 Mes Feuilles</button>
+      <button class="fav-tab-btn" id="sheetTabBtn" data-target="ch-feuille">Mes Feuilles</button>
       <button class="fav-tab-btn" id="favTabBtn" data-target="ch-favoris">
-        ★ Mes Capacités <span class="fav-count" id="favCount">0</span>
+        Mes Capacités <span class="fav-count" id="favCount">0</span>
       </button>
-      <button class="theme-toggle" id="themeToggle">🌗 Thème</button>
-      <div class="version-tag">Codex : 2.0<br>Règles : 7.2.0</div>
+      <button class="theme-toggle" id="themeToggle">Thème</button>
+      <div class="version-tag">Codex : 2.1<br>Règles : 7.2.0</div>
     </div>
     <nav class="chapter-nav" id="chapterNav">
       
@@ -3246,7 +3246,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </details>
 </section>
 <section class="favoris-panel" id="ch-favoris">
-  <h2 class="chapter-title">★ Mes Capacités</h2>
+  <h2 class="chapter-title">Mes Capacités</h2>
   <div class="fav-key-box">
     <h3>Clé de favoris</h3>
     <p class="fav-key-hint">Cette clé résume tout ce que tu as coché. Copie-la pour la garder, ou colle-en une pour restaurer une sélection (sur cet appareil ou un autre).</p>
@@ -3265,19 +3265,18 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </section>
 <section class="sheet-panel" id="ch-feuille">
   <h2 class="chapter-title">Mes Feuilles</h2>
-  <div class="sheet-bar">
-    <button data-act="prev">◀ Précédente</button>
+  <div class="sheet-bar sheet-nav">
+    <button data-act="prev" aria-label="Page précédente">◀ <span>Précédente</span></button>
     <select id="sheetSelect" aria-label="Aller à la page"></select>
-    <button data-act="next">Suivante ▶</button>
-    <button data-act="view" id="sheetView"></button>
-    <span class="sheet-sep"></span>
-    <button data-act="undo" id="sheetUndo" title="Annuler la dernière action">↩ Annuler</button>
-    <button data-act="export" title="Télécharger la feuille dans un fichier">💾 Sauvegarder</button>
-    <button data-act="import" title="Ouvrir une feuille sauvegardée">📂 Charger</button>
-    <button data-act="clear" id="sheetClear" title="Repartir d'une feuille vierge">Vider</button>
-    <span class="sheet-status" id="sheetStatus" role="status"></span>
+    <button data-act="next" aria-label="Page suivante"><span>Suivante</span> ▶</button>
   </div>
-  <p class="sheet-help">Clique où tu veux sur la page et écris. Fais glisser un texte pour le déplacer, efface-le pour le supprimer.</p>
+  <div class="sheet-bar">
+    <button data-act="undo" id="sheetUndo" title="Annuler la dernière action">Annuler</button>
+    <button data-act="import" title="Ouvrir une feuille sauvegardée">Charger</button>
+    <button data-act="export" title="Télécharger la feuille dans un fichier">Sauvegarder</button>
+    <button data-act="clear" id="sheetClear" title="Repartir d'une feuille vierge">Vider</button>
+  </div>
+  <p class="sheet-status" id="sheetStatus" role="status"></p>
   <div class="sheet-book" id="sheetBook"></div>
   <div class="sheet-bar">
     <button data-act="prev">◀ Précédente</button>
@@ -4079,10 +4078,10 @@ window.ELDRITCH_PAGES = ["data:image/webp;base64,UklGRshUAgBXRUJQVlA4ILxUAgAw/Qq
 
   var $ = function(id){ return document.getElementById(id); };
   var book=$("sheetBook"), sel=$("sheetSelect"), statusEl=$("sheetStatus"), undoBtn=$("sheetUndo"),
-      viewBtn=$("sheetView"), clearBtn=$("sheetClear"), fileIn=$("sheetFile"), panel=$("ch-feuille");
+      clearBtn=$("sheetClear"), fileIn=$("sheetFile"), panel=$("ch-feuille");
   var mobile = window.matchMedia("(max-width: 900px)");
-  var view = {page:1, two:true};
-  try { var v0=JSON.parse(localStorage.getItem(VIEW_KEY)); if(v0 && v0.page>=1 && v0.page<=14) view={page:v0.page|0, two:v0.two!==false}; } catch(e){}
+  var view = {page:1};
+  try { var v0=JSON.parse(localStorage.getItem(VIEW_KEY)); if(v0 && v0.page>=1 && v0.page<=14) view={page:v0.page|0}; } catch(e){}
 
   // ---------- Données ----------
   function num(v,lo,hi,d){ v=Number(v); return isFinite(v) ? Math.max(lo,Math.min(hi,v)) : d; }
@@ -4107,7 +4106,7 @@ window.ELDRITCH_PAGES = ["data:image/webp;base64,UklGRshUAgBXRUJQVlA4ILxUAgAw/Qq
   function say(msg,bad){ statusEl.textContent=msg; statusEl.classList.toggle("bad",!!bad); }
   function persist(){
     try { localStorage.setItem(KEY, snap()); say("Enregistré ✓"); }
-    catch(e){ say("Non enregistré : utilise 💾 Sauvegarder", true); }
+    catch(e){ say("Non enregistré : utilise Sauvegarder", true); }
   }
   function commit(){
     var now=snap();
@@ -4123,7 +4122,7 @@ window.ELDRITCH_PAGES = ["data:image/webp;base64,UklGRshUAgBXRUJQVlA4ILxUAgAw/Qq
   // ---------- Affichage ----------
   function u(n){ return (n/15).toFixed(3)+"cqw"; }
   function lh(s){ return s<26 ? 33 : s<=50 ? 66 : s*1.3; }
-  function twoUp(){ return view.two && !mobile.matches; }
+  function twoUp(){ return !mobile.matches; }
   function visible(){
     if(!twoUp()) return [view.page];
     var l=view.page-view.page%2;
@@ -4156,8 +4155,6 @@ window.ELDRITCH_PAGES = ["data:image/webp;base64,UklGRshUAgBXRUJQVlA4ILxUAgAw/Qq
     sel.value=vis.indexOf(view.page)>=0?view.page:vis[0];
     panel.querySelectorAll('[data-act="prev"]').forEach(function(b){ b.disabled=vis[0]===1; });
     panel.querySelectorAll('[data-act="next"]').forEach(function(b){ b.disabled=vis[vis.length-1]===14; });
-    viewBtn.textContent=view.two?"Voir 1 page":"Voir 2 pages";
-    viewBtn.style.display=mobile.matches?"none":"";
     undoBtn.disabled=!undo.length;
   }
   function turn(dir){
@@ -4327,10 +4324,9 @@ window.ELDRITCH_PAGES = ["data:image/webp;base64,UklGRshUAgBXRUJQVlA4ILxUAgAw/Qq
   var acts={
     prev:function(){ turn(-1); }, next:function(){ turn(1); }, undo:doUndo, "export":exportFile,
     "import":function(){ fileIn.click(); },
-    view:function(){ view.page=visible()[0]; view.two=!view.two; saveView(); render(); },
     clear:function(){
       if(!armed){ clearBtn.textContent="Tout effacer ?"; clearBtn.classList.add("confirm"); armed=setTimeout(disarm,4000); return; }
-      disarm(); state=empty(); commit(); render(); say("Feuille vidée (↩ pour annuler)");
+      disarm(); state=empty(); commit(); render(); say("Feuille vidée (Annuler pour revenir)");
     }
   };
   panel.addEventListener("click",function(e){
