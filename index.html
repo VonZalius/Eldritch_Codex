@@ -586,6 +586,9 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 #persoTitle{white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
 #persoTitle.long{font-size:clamp(1.45rem,4vw,2.4rem); padding-top:.35em;}
 @media (max-width:860px){.perso-new{min-height:140px;} .perso-acts{padding:0 8px 14px;} .perso-acts button{padding:8px 6px; font-size:.92rem;} .perso-head{margin:0 6px 16px;} .perso-tab{padding:6px 12px 8px;}}
+table.tbl-jets td:nth-child(n+2),table.tbl-jets tr.tbl-headrow th:nth-child(n+2){text-align:center;}
+table.tbl-jets td:nth-child(3){color:inherit; font-weight:inherit;}
+@media (max-width:600px){table.tbl-jets td,table.tbl-jets tr.tbl-headrow th{padding:7px 6px;}}
 @media (prefers-reduced-motion:reduce){*{animation:none !important; transition:none !important;}}
 </style>
 </head>
@@ -639,61 +642,70 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
     <span class="toc-chap-title">Temps libre</span>
     <span class="chapnav-caret">▾</span>
   </button>
-  <div class="chap-dropdown"><div class="chap-dropdown-inner"><ul class="toc-sublist"><li><a href="#sec-IV-A" class="toc-sub" data-nav="sec-IV-A"><span class="toc-sub-num">IV.A</span>S'Entraîner</a></li><li><a href="#sec-IV-B" class="toc-sub" data-nav="sec-IV-B"><span class="toc-sub-num">IV.B</span>Récolter des matériaux</a></li><li><a href="#sec-IV-C" class="toc-sub" data-nav="sec-IV-C"><span class="toc-sub-num">IV.C</span>Faire de l'artisanat</a></li><li><a href="#sec-IV-D" class="toc-sub" data-nav="sec-IV-D"><span class="toc-sub-num">IV.D</span>Se reposer</a></li><li><a href="#sec-IV-E" class="toc-sub" data-nav="sec-IV-E"><span class="toc-sub-num">IV.E</span>Manger</a></li><li><a href="#sec-IV-F" class="toc-sub" data-nav="sec-IV-F"><span class="toc-sub-num">IV.F</span>Voyages</a></li><li><a href="#sec-IV-G" class="toc-sub" data-nav="sec-IV-G"><span class="toc-sub-num">IV.G</span>Sujet de conversation</a></li></ul></div></div>
+  <div class="chap-dropdown"><div class="chap-dropdown-inner"><ul class="toc-sublist"><li><a href="#sec-IV-A" class="toc-sub" data-nav="sec-IV-A"><span class="toc-sub-num">IV.A</span>S'Entraîner</a></li><li><a href="#sec-IV-B" class="toc-sub" data-nav="sec-IV-B"><span class="toc-sub-num">IV.B</span>Récolter des matériaux</a></li><li><a href="#sec-IV-C" class="toc-sub" data-nav="sec-IV-C"><span class="toc-sub-num">IV.C</span>Faire de l'artisanat</a></li><li><a href="#sec-IV-D" class="toc-sub" data-nav="sec-IV-D"><span class="toc-sub-num">IV.D</span>Se reposer</a></li><li><a href="#sec-IV-E" class="toc-sub" data-nav="sec-IV-E"><span class="toc-sub-num">IV.E</span>Manger</a></li></ul></div></div>
 </div>
 
 <div class="chapnav-item" data-chapter-block="ch-V">
-  <button class="toc-chap-btn" data-nav="ch-V" data-target="ch-V" title="V. COMBAT">
+  <button class="toc-chap-btn" data-nav="ch-V" data-target="ch-V" title="V. ACTION">
     <span class="toc-chap-num">V.</span>
-    <span class="toc-chap-title">Combat</span>
+    <span class="toc-chap-title">Action</span>
     <span class="chapnav-caret">▾</span>
   </button>
-  <div class="chap-dropdown"><div class="chap-dropdown-inner"><ul class="toc-sublist"><li><a href="#sec-V-A" class="toc-sub" data-nav="sec-V-A"><span class="toc-sub-num">V.A</span>Les Points de Vie en combat</a></li><li><a href="#sec-V-B" class="toc-sub" data-nav="sec-V-B"><span class="toc-sub-num">V.B</span>Ordre de jeu</a></li><li><a href="#sec-V-C" class="toc-sub" data-nav="sec-V-C"><span class="toc-sub-num">V.C</span>Préparer un adversaire</a></li><li><a href="#sec-V-D" class="toc-sub" data-nav="sec-V-D"><span class="toc-sub-num">V.D</span>Les tours de jeu</a></li><li><a href="#sec-V-E" class="toc-sub" data-nav="sec-V-E"><span class="toc-sub-num">V.E</span>Les attaques</a></li><li><a href="#sec-V-F" class="toc-sub" data-nav="sec-V-F"><span class="toc-sub-num">V.F</span>Les effets de statut</a></li></ul></div></div>
+  <div class="chap-dropdown"><div class="chap-dropdown-inner"><ul class="toc-sublist"><li><a href="#sec-V-A" class="toc-sub" data-nav="sec-V-A"><span class="toc-sub-num">V.A</span>Voyages</a></li><li><a href="#sec-V-B" class="toc-sub" data-nav="sec-V-B"><span class="toc-sub-num">V.B</span>Sujet de conversation</a></li><li><a href="#sec-V-C" class="toc-sub" data-nav="sec-V-C"><span class="toc-sub-num">V.C</span>Péripéties</a></li></ul></div></div>
 </div>
 
 <div class="chapnav-item" data-chapter-block="ch-VI">
-  <button class="toc-chap-btn" data-nav="ch-VI" data-target="ch-VI" title="VI. ÉQUIPEMENT">
+  <button class="toc-chap-btn" data-nav="ch-VI" data-target="ch-VI" title="VI. COMBAT">
     <span class="toc-chap-num">VI.</span>
-    <span class="toc-chap-title">Équipement</span>
+    <span class="toc-chap-title">Combat</span>
     <span class="chapnav-caret">▾</span>
   </button>
-  <div class="chap-dropdown"><div class="chap-dropdown-inner"><ul class="toc-sublist"><li><a href="#sec-VI-A" class="toc-sub" data-nav="sec-VI-A"><span class="toc-sub-num">VI.A</span>Armes et Maniement</a></li><li><a href="#sec-VI-B" class="toc-sub" data-nav="sec-VI-B"><span class="toc-sub-num">VI.B</span>Armures et vêtements</a></li><li><a href="#sec-VI-C" class="toc-sub" data-nav="sec-VI-C"><span class="toc-sub-num">VI.C</span>Sacoche et emplacements rapides</a></li><li><a href="#sec-VI-D" class="toc-sub" data-nav="sec-VI-D"><span class="toc-sub-num">VI.D</span>Liste d'objets</a></li><li><a href="#sec-VI-E" class="toc-sub" data-nav="sec-VI-E"><span class="toc-sub-num">VI.E</span>Les Manuscrits</a></li></ul></div></div>
+  <div class="chap-dropdown"><div class="chap-dropdown-inner"><ul class="toc-sublist"><li><a href="#sec-VI-A" class="toc-sub" data-nav="sec-VI-A"><span class="toc-sub-num">VI.A</span>Les Points de Vie en combat</a></li><li><a href="#sec-VI-B" class="toc-sub" data-nav="sec-VI-B"><span class="toc-sub-num">VI.B</span>Ordre de jeu</a></li><li><a href="#sec-VI-C" class="toc-sub" data-nav="sec-VI-C"><span class="toc-sub-num">VI.C</span>Préparer un adversaire</a></li><li><a href="#sec-VI-D" class="toc-sub" data-nav="sec-VI-D"><span class="toc-sub-num">VI.D</span>Les tours de jeu</a></li><li><a href="#sec-VI-E" class="toc-sub" data-nav="sec-VI-E"><span class="toc-sub-num">VI.E</span>Les attaques</a></li><li><a href="#sec-VI-F" class="toc-sub" data-nav="sec-VI-F"><span class="toc-sub-num">VI.F</span>Les effets de statut</a></li></ul></div></div>
 </div>
 
 <div class="chapnav-item" data-chapter-block="ch-VII">
-  <button class="toc-chap-btn" data-nav="ch-VII" data-target="ch-VII" title="VII. BUTIN">
+  <button class="toc-chap-btn" data-nav="ch-VII" data-target="ch-VII" title="VII. ÉQUIPEMENT">
     <span class="toc-chap-num">VII.</span>
-    <span class="toc-chap-title">Butin</span>
+    <span class="toc-chap-title">Équipement</span>
     <span class="chapnav-caret">▾</span>
   </button>
-  <div class="chap-dropdown"><div class="chap-dropdown-inner"><ul class="toc-sublist"><li><a href="#sec-VII-0" class="toc-sub" data-nav="sec-VII-0"><span class="toc-sub-num">VII.0</span>Type de butin</a></li><li><a href="#sec-VII-1" class="toc-sub" data-nav="sec-VII-1"><span class="toc-sub-num">VII.1</span>Pièces</a></li><li><a href="#sec-VII-2" class="toc-sub" data-nav="sec-VII-2"><span class="toc-sub-num">VII.2</span>Matériaux</a></li><li><a href="#sec-VII-3" class="toc-sub" data-nav="sec-VII-3"><span class="toc-sub-num">VII.3</span>Consommables</a></li><li><a href="#sec-VII-4" class="toc-sub" data-nav="sec-VII-4"><span class="toc-sub-num">VII.4</span>Armes</a></li><li><a href="#sec-VII-5" class="toc-sub" data-nav="sec-VII-5"><span class="toc-sub-num">VII.5</span>Armures</a></li><li><a href="#sec-VII-6" class="toc-sub" data-nav="sec-VII-6"><span class="toc-sub-num">VII.6</span>Accessoires</a></li><li><a href="#sec-VII-7" class="toc-sub" data-nav="sec-VII-7"><span class="toc-sub-num">VII.7</span>Recettes</a></li><li><a href="#sec-VII-8" class="toc-sub" data-nav="sec-VII-8"><span class="toc-sub-num">VII.8</span>Manuscrits</a></li></ul></div></div>
+  <div class="chap-dropdown"><div class="chap-dropdown-inner"><ul class="toc-sublist"><li><a href="#sec-VII-A" class="toc-sub" data-nav="sec-VII-A"><span class="toc-sub-num">VII.A</span>Armes et Maniement</a></li><li><a href="#sec-VII-B" class="toc-sub" data-nav="sec-VII-B"><span class="toc-sub-num">VII.B</span>Armures et vêtements</a></li><li><a href="#sec-VII-C" class="toc-sub" data-nav="sec-VII-C"><span class="toc-sub-num">VII.C</span>Sacoche et emplacements rapides</a></li><li><a href="#sec-VII-D" class="toc-sub" data-nav="sec-VII-D"><span class="toc-sub-num">VII.D</span>Liste d'objets</a></li><li><a href="#sec-VII-E" class="toc-sub" data-nav="sec-VII-E"><span class="toc-sub-num">VII.E</span>Les Manuscrits</a></li></ul></div></div>
 </div>
 
 <div class="chapnav-item" data-chapter-block="ch-VIII">
-  <button class="toc-chap-btn" data-nav="ch-VIII" data-target="ch-VIII" title="VIII. CAPACITÉS">
+  <button class="toc-chap-btn" data-nav="ch-VIII" data-target="ch-VIII" title="VIII. BUTIN">
     <span class="toc-chap-num">VIII.</span>
-    <span class="toc-chap-title">Capacités</span>
+    <span class="toc-chap-title">Butin</span>
     <span class="chapnav-caret">▾</span>
   </button>
-  <div class="chap-dropdown"><div class="chap-dropdown-inner"><ul class="toc-sublist"><li><a href="#sec-VIII-A" class="toc-sub" data-nav="sec-VIII-A"><span class="toc-sub-num">VIII.A</span>Les Capacités</a></li><li><a href="#sec-VIII-B" class="toc-sub" data-nav="sec-VIII-B"><span class="toc-sub-num">VIII.B</span>Les Arbres de Compétences (Les Fables)</a></li><li><a href="#sec-VIII-C" class="toc-sub" data-nav="sec-VIII-C"><span class="toc-sub-num">VIII.C</span>Chasseur de Troll</a></li><li><a href="#sec-VIII-D" class="toc-sub" data-nav="sec-VIII-D"><span class="toc-sub-num">VIII.D</span>Dompteur de Phénix</a></li><li><a href="#sec-VIII-E" class="toc-sub" data-nav="sec-VIII-E"><span class="toc-sub-num">VIII.E</span>Mystifieur de Vouivre</a></li><li><a href="#sec-VIII-F" class="toc-sub" data-nav="sec-VIII-F"><span class="toc-sub-num">VIII.F</span>Créateur de Chimère</a></li></ul></div></div>
+  <div class="chap-dropdown"><div class="chap-dropdown-inner"><ul class="toc-sublist"><li><a href="#sec-VIII-0" class="toc-sub" data-nav="sec-VIII-0"><span class="toc-sub-num">VIII.0</span>Type de butin</a></li><li><a href="#sec-VIII-1" class="toc-sub" data-nav="sec-VIII-1"><span class="toc-sub-num">VIII.1</span>Pièces</a></li><li><a href="#sec-VIII-2" class="toc-sub" data-nav="sec-VIII-2"><span class="toc-sub-num">VIII.2</span>Matériaux</a></li><li><a href="#sec-VIII-3" class="toc-sub" data-nav="sec-VIII-3"><span class="toc-sub-num">VIII.3</span>Consommables</a></li><li><a href="#sec-VIII-4" class="toc-sub" data-nav="sec-VIII-4"><span class="toc-sub-num">VIII.4</span>Armes</a></li><li><a href="#sec-VIII-5" class="toc-sub" data-nav="sec-VIII-5"><span class="toc-sub-num">VIII.5</span>Armures</a></li><li><a href="#sec-VIII-6" class="toc-sub" data-nav="sec-VIII-6"><span class="toc-sub-num">VIII.6</span>Accessoires</a></li><li><a href="#sec-VIII-7" class="toc-sub" data-nav="sec-VIII-7"><span class="toc-sub-num">VIII.7</span>Recettes</a></li><li><a href="#sec-VIII-8" class="toc-sub" data-nav="sec-VIII-8"><span class="toc-sub-num">VIII.8</span>Manuscrits</a></li></ul></div></div>
 </div>
 
 <div class="chapnav-item" data-chapter-block="ch-IX">
-  <button class="toc-chap-btn" data-nav="ch-IX" data-target="ch-IX" title="IX. CLASSES">
+  <button class="toc-chap-btn" data-nav="ch-IX" data-target="ch-IX" title="IX. CAPACITÉS">
     <span class="toc-chap-num">IX.</span>
-    <span class="toc-chap-title">Classes</span>
+    <span class="toc-chap-title">Capacités</span>
     <span class="chapnav-caret">▾</span>
   </button>
-  <div class="chap-dropdown"><div class="chap-dropdown-inner"><ul class="toc-sublist"><li><a href="#sec-IX-1" class="toc-sub" data-nav="sec-IX-1"><span class="toc-sub-num">IX.1</span>Le Mancien</a></li><li><a href="#sec-IX-2" class="toc-sub" data-nav="sec-IX-2"><span class="toc-sub-num">IX.2</span>L'Alchimiste</a></li><li><a href="#sec-IX-3" class="toc-sub" data-nav="sec-IX-3"><span class="toc-sub-num">IX.3</span>Le Clerc</a></li><li><a href="#sec-IX-4" class="toc-sub" data-nav="sec-IX-4"><span class="toc-sub-num">IX.4</span>Le Paladin</a></li><li><a href="#sec-IX-5" class="toc-sub" data-nav="sec-IX-5"><span class="toc-sub-num">IX.5</span>Le Shaman</a></li><li><a href="#sec-IX-6" class="toc-sub" data-nav="sec-IX-6"><span class="toc-sub-num">IX.6</span>Le Nayra</a></li><li><a href="#sec-IX-7" class="toc-sub" data-nav="sec-IX-7"><span class="toc-sub-num">IX.7</span>Le Nécromant</a></li><li><a href="#sec-IX-8" class="toc-sub" data-nav="sec-IX-8"><span class="toc-sub-num">IX.8</span>Le Cultiste</a></li><li><a href="#sec-IX-9" class="toc-sub" data-nav="sec-IX-9"><span class="toc-sub-num">IX.9</span>Le Guerrier</a></li><li><a href="#sec-IX-10" class="toc-sub" data-nav="sec-IX-10"><span class="toc-sub-num">IX.10</span>Le Barbare</a></li><li><a href="#sec-IX-11" class="toc-sub" data-nav="sec-IX-11"><span class="toc-sub-num">IX.11</span>L'Eldorien</a></li><li><a href="#sec-IX-12" class="toc-sub" data-nav="sec-IX-12"><span class="toc-sub-num">IX.12</span>L'Éclaireur</a></li><li><a href="#sec-IX-13" class="toc-sub" data-nav="sec-IX-13"><span class="toc-sub-num">IX.13</span>Le Voleur</a></li><li><a href="#sec-IX-14" class="toc-sub" data-nav="sec-IX-14"><span class="toc-sub-num">IX.14</span>L'Assassin</a></li><li><a href="#sec-IX-15" class="toc-sub" data-nav="sec-IX-15"><span class="toc-sub-num">IX.15</span>Le Dompteur</a></li><li><a href="#sec-IX-16" class="toc-sub" data-nav="sec-IX-16"><span class="toc-sub-num">IX.16</span>L'Abroniste</a></li><li><a href="#sec-IX-17" class="toc-sub" data-nav="sec-IX-17"><span class="toc-sub-num">IX.17</span>Le Vampire</a></li><li><a href="#sec-IX-18" class="toc-sub" data-nav="sec-IX-18"><span class="toc-sub-num">IX.18</span>Le Lycanthrope</a></li></ul></div></div>
+  <div class="chap-dropdown"><div class="chap-dropdown-inner"><ul class="toc-sublist"><li><a href="#sec-IX-A" class="toc-sub" data-nav="sec-IX-A"><span class="toc-sub-num">IX.A</span>Les Capacités</a></li><li><a href="#sec-IX-B" class="toc-sub" data-nav="sec-IX-B"><span class="toc-sub-num">IX.B</span>Les Arbres de Compétences (Les Fables)</a></li><li><a href="#sec-IX-C" class="toc-sub" data-nav="sec-IX-C"><span class="toc-sub-num">IX.C</span>Chasseur de Troll</a></li><li><a href="#sec-IX-D" class="toc-sub" data-nav="sec-IX-D"><span class="toc-sub-num">IX.D</span>Dompteur de Phénix</a></li><li><a href="#sec-IX-E" class="toc-sub" data-nav="sec-IX-E"><span class="toc-sub-num">IX.E</span>Mystifieur de Vouivre</a></li><li><a href="#sec-IX-F" class="toc-sub" data-nav="sec-IX-F"><span class="toc-sub-num">IX.F</span>Créateur de Chimère</a></li></ul></div></div>
 </div>
 
 <div class="chapnav-item" data-chapter-block="ch-X">
-  <button class="toc-chap-btn" data-nav="ch-X" data-target="ch-X" title="X. APPRENTISSAGES">
+  <button class="toc-chap-btn" data-nav="ch-X" data-target="ch-X" title="X. CLASSES">
     <span class="toc-chap-num">X.</span>
+    <span class="toc-chap-title">Classes</span>
+    <span class="chapnav-caret">▾</span>
+  </button>
+  <div class="chap-dropdown"><div class="chap-dropdown-inner"><ul class="toc-sublist"><li><a href="#sec-X-1" class="toc-sub" data-nav="sec-X-1"><span class="toc-sub-num">X.1</span>Le Mancien</a></li><li><a href="#sec-X-2" class="toc-sub" data-nav="sec-X-2"><span class="toc-sub-num">X.2</span>L'Alchimiste</a></li><li><a href="#sec-X-3" class="toc-sub" data-nav="sec-X-3"><span class="toc-sub-num">X.3</span>Le Clerc</a></li><li><a href="#sec-X-4" class="toc-sub" data-nav="sec-X-4"><span class="toc-sub-num">X.4</span>Le Paladin</a></li><li><a href="#sec-X-5" class="toc-sub" data-nav="sec-X-5"><span class="toc-sub-num">X.5</span>Le Shaman</a></li><li><a href="#sec-X-6" class="toc-sub" data-nav="sec-X-6"><span class="toc-sub-num">X.6</span>Le Nayra</a></li><li><a href="#sec-X-7" class="toc-sub" data-nav="sec-X-7"><span class="toc-sub-num">X.7</span>Le Nécromant</a></li><li><a href="#sec-X-8" class="toc-sub" data-nav="sec-X-8"><span class="toc-sub-num">X.8</span>Le Cultiste</a></li><li><a href="#sec-X-9" class="toc-sub" data-nav="sec-X-9"><span class="toc-sub-num">X.9</span>Le Guerrier</a></li><li><a href="#sec-X-10" class="toc-sub" data-nav="sec-X-10"><span class="toc-sub-num">X.10</span>Le Barbare</a></li><li><a href="#sec-X-11" class="toc-sub" data-nav="sec-X-11"><span class="toc-sub-num">X.11</span>L'Eldorien</a></li><li><a href="#sec-X-12" class="toc-sub" data-nav="sec-X-12"><span class="toc-sub-num">X.12</span>L'Éclaireur</a></li><li><a href="#sec-X-13" class="toc-sub" data-nav="sec-X-13"><span class="toc-sub-num">X.13</span>Le Voleur</a></li><li><a href="#sec-X-14" class="toc-sub" data-nav="sec-X-14"><span class="toc-sub-num">X.14</span>L'Assassin</a></li><li><a href="#sec-X-15" class="toc-sub" data-nav="sec-X-15"><span class="toc-sub-num">X.15</span>Le Dompteur</a></li><li><a href="#sec-X-16" class="toc-sub" data-nav="sec-X-16"><span class="toc-sub-num">X.16</span>L'Abroniste</a></li><li><a href="#sec-X-17" class="toc-sub" data-nav="sec-X-17"><span class="toc-sub-num">X.17</span>Le Vampire</a></li><li><a href="#sec-X-18" class="toc-sub" data-nav="sec-X-18"><span class="toc-sub-num">X.18</span>Le Lycanthrope</a></li></ul></div></div>
+</div>
+
+<div class="chapnav-item" data-chapter-block="ch-XI">
+  <button class="toc-chap-btn" data-nav="ch-XI" data-target="ch-XI" title="XI. APPRENTISSAGES">
+    <span class="toc-chap-num">XI.</span>
     <span class="toc-chap-title">Apprentissages</span>
     <span class="chapnav-caret">▾</span>
   </button>
-  <div class="chap-dropdown"><div class="chap-dropdown-inner"><ul class="toc-sublist"><li><a href="#sec-X-A" class="toc-sub" data-nav="sec-X-A"><span class="toc-sub-num">X.A</span>Apprentissage d'Embuscade</a></li><li><a href="#sec-X-B" class="toc-sub" data-nav="sec-X-B"><span class="toc-sub-num">X.B</span>Apprentissage de Menuiserie</a></li><li><a href="#sec-X-C" class="toc-sub" data-nav="sec-X-C"><span class="toc-sub-num">X.C</span>Apprentissage d'Adoration</a></li><li><a href="#sec-X-D" class="toc-sub" data-nav="sec-X-D"><span class="toc-sub-num">X.D</span>Apprentissage de Dévotion</a></li><li><a href="#sec-X-E" class="toc-sub" data-nav="sec-X-E"><span class="toc-sub-num">X.E</span>Apprentissage d'Artisanat</a></li></ul></div></div>
+  <div class="chap-dropdown"><div class="chap-dropdown-inner"><ul class="toc-sublist"><li><a href="#sec-XI-A" class="toc-sub" data-nav="sec-XI-A"><span class="toc-sub-num">XI.A</span>Apprentissage d'Embuscade</a></li><li><a href="#sec-XI-B" class="toc-sub" data-nav="sec-XI-B"><span class="toc-sub-num">XI.B</span>Apprentissage de Menuiserie</a></li><li><a href="#sec-XI-C" class="toc-sub" data-nav="sec-XI-C"><span class="toc-sub-num">XI.C</span>Apprentissage d'Adoration</a></li><li><a href="#sec-XI-D" class="toc-sub" data-nav="sec-XI-D"><span class="toc-sub-num">XI.D</span>Apprentissage de Dévotion</a></li><li><a href="#sec-XI-E" class="toc-sub" data-nav="sec-XI-E"><span class="toc-sub-num">XI.E</span>Apprentissage d'Artisanat</a></li></ul></div></div>
 </div>
     </nav>
   </header>
@@ -711,7 +723,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <ul class="rule-list">
 <li>Nom, Prénom (ou pseudo) et Âge sont les premières informations.</li>
 <li>Race — orc, elfe, humain, nain, ou toute autre — ainsi que le lieu d'Origine. Il n'y a pas de restriction de race ; référez-vous à votre Maître du Jeu pour connaître ses permissions.</li>
-<li>Classe : définit un ensemble d'attributs de départ (<a class="ref" href="#ch-IX" data-nav="ch-IX">IX</a>). Ce n'est pas la Classe qui évolue au fil des sessions, mais bien le personnage — il pourra évoluer dans une direction complètement différente de son point de départ.</li>
+<li>Classe : définit un ensemble d'attributs de départ (<a class="ref" href="#ch-X" data-nav="ch-X">X</a>). Ce n'est pas la Classe qui évolue au fil des sessions, mais bien le personnage — il pourra évoluer dans une direction complètement différente de son point de départ.</li>
 <li>Métier : peut changer au cours de l'aventure. Important pour la construction du personnage, sans autre limite que l'imagination du joueur et les directives du Maître du Jeu.</li>
 <li>Alignement : neuf degrés, rangés en tableau 3x3. Les rangées "Bon - Neutre - Mauvais" définissent le degré de bonté/méchanceté ; les colonnes "Loyal - Neutre - Chaotique" réfèrent au respect envers la famille ou les supérieurs, ou à l'inverse à l'égocentrisme.</li>
 <li>État : courte description de l'état physique et mental du personnage (ex. s'il lui manque un bras).</li>
@@ -778,16 +790,16 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <li>Points de Progrès : augmentent le maximum de PV ou les Bases des Statistiques (<a class="ref" href="#sec-III-C" data-nav="sec-III-C">III.C</a>).</li>
 <li>Points de Mérite : augmentent le maximum d'Énergie/Mana, ou achètent des Capacités dans les arbres de compétences (<a class="ref" href="#sec-III-D" data-nav="sec-III-D">III.D</a>).</li>
 </ul>
-<p>L'Énergie et le Mana sont les ressources dépensées pour activer vos Capacités (<a class="ref" href="#ch-VIII" data-nav="ch-VIII">VIII</a>). Chaque personnage débute avec 20 Énergie et 20 Mana maximum, et les régénère au repos (<a class="ref" href="#sec-IV-D" data-nav="sec-IV-D">IV.D</a>).</p></div>
+<p>L'Énergie et le Mana sont les ressources dépensées pour activer vos Capacités (<a class="ref" href="#ch-IX" data-nav="ch-IX">IX</a>). Chaque personnage débute avec 20 Énergie et 20 Mana maximum, et les régénère au repos (<a class="ref" href="#sec-IV-D" data-nav="sec-IV-D">IV.D</a>).</p></div>
 </details>
 <details class="accordion" id="sec-I-D">
   <summary><span class="sec-num">I.D</span> Vos biens et possessions</summary>
   <div class="accordion-body"><h4 class="subhead">Armes</h4>
-<p>Votre personnage peut porter jusqu'à 3 armes, mais n'en équiper que 2 à une main ou 1 à deux mains simultanément (<a class="ref" href="#sec-VI-A" data-nav="sec-VI-A">VI.A</a>). À la création, choisissez une arme de départ avec l'aide du Maître du Jeu ; vous en obtenez alors la maîtrise totale de Classe (50/50, aucun malus de Maniement).</p>
+<p>Votre personnage peut porter jusqu'à 3 armes, mais n'en équiper que 2 à une main ou 1 à deux mains simultanément (<a class="ref" href="#sec-VII-A" data-nav="sec-VII-A">VII.A</a>). À la création, choisissez une arme de départ avec l'aide du Maître du Jeu ; vous en obtenez alors la maîtrise totale de Classe (50/50, aucun malus de Maniement).</p>
 <h4 class="subhead">Vêtements et armures</h4>
-<p>7 emplacements (tête, épaules, bras, torse, hanches, jambes, pieds), un objet par emplacement. Aucun bonus à la création (<a class="ref" href="#sec-VI-B" data-nav="sec-VI-B">VI.B</a>).</p>
+<p>7 emplacements (tête, épaules, bras, torse, hanches, jambes, pieds), un objet par emplacement. Aucun bonus à la création (<a class="ref" href="#sec-VII-B" data-nav="sec-VII-B">VII.B</a>).</p>
 <h4 class="subhead">Sacoche</h4>
-<p>23 emplacements pour le reste de l'inventaire. Parmi eux, certains peuvent être cochés comme Emplacements rapides pour un accès facilité en combat (1 seul coché au départ) (<a class="ref" href="#sec-VI-C" data-nav="sec-VI-C">VI.C</a>).</p>
+<p>23 emplacements pour le reste de l'inventaire. Parmi eux, certains peuvent être cochés comme Emplacements rapides pour un accès facilité en combat (1 seul coché au départ) (<a class="ref" href="#sec-VII-C" data-nav="sec-VII-C">VII.C</a>).</p>
 <p>À la création, lancez 1D100 (montant de Pièces de départ) et 1D10 (nombre d'objets à choisir dans la liste suivante, à ajouter à votre sacoche) :</p>
 <ul class="rule-list">
 <li>Une tente</li>
@@ -804,14 +816,14 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </details>
 <details class="accordion" id="sec-I-E">
   <summary><span class="sec-num">I.E</span> Capacités (aperçu)</summary>
-  <div class="accordion-body"><p>Les Capacités sont des pouvoirs particuliers activables (ou passifs) par le personnage. À la création, vous recevez automatiquement les 4 Capacités innées de votre Classe. Les règles complètes des types et paliers de réussite (<a class="ref" href="#ch-VIII" data-nav="ch-VIII">VIII</a>), la liste des Classes et de leurs Capacités innées (<a class="ref" href="#ch-IX" data-nav="ch-IX">IX</a>), et les arbres de compétences achetables avec les Points de Mérite (<a class="ref" href="#ch-VIII" data-nav="ch-VIII">VIII</a>) sont détaillés plus loin.</p></div>
+  <div class="accordion-body"><p>Les Capacités sont des pouvoirs particuliers activables (ou passifs) par le personnage. À la création, vous recevez automatiquement les 4 Capacités innées de votre Classe. Les règles complètes des types et paliers de réussite (<a class="ref" href="#ch-IX" data-nav="ch-IX">IX</a>), la liste des Classes et de leurs Capacités innées (<a class="ref" href="#ch-X" data-nav="ch-X">X</a>), et les arbres de compétences achetables avec les Points de Mérite (<a class="ref" href="#ch-IX" data-nav="ch-IX">IX</a>) sont détaillés plus loin.</p></div>
 </details>
 <details class="accordion" id="sec-I-F">
   <summary><span class="sec-num">I.F</span> Formations acquises</summary>
   <div class="accordion-body"><h4 class="subhead">Recettes</h4>
-<p>Certains équipements (<a class="ref" href="#sec-VI-D" data-nav="sec-VI-D">VI.D</a>) nécessitent une Recette pour être fabriqués. Elles se trouvent, s'achètent ou se gagnent en récompense (<a class="ref" href="#sec-IV-C" data-nav="sec-IV-C">IV.C</a>).</p>
+<p>Certains équipements (<a class="ref" href="#sec-VII-D" data-nav="sec-VII-D">VII.D</a>) nécessitent une Recette pour être fabriqués. Elles se trouvent, s'achètent ou se gagnent en récompense (<a class="ref" href="#sec-IV-C" data-nav="sec-IV-C">IV.C</a>).</p>
 <h4 class="subhead">Apprentissages</h4>
-<p>Un Apprentissage représente un savoir-faire acquis en cours d'aventure (menuiserie, pièges, rites...), généralement débloqué via un manuel dédié, puis développé par Entraînement (<a class="ref" href="#sec-IV-A" data-nav="sec-IV-A">IV.A</a>). Les 5 systèmes d'Apprentissage actuellement définis sont détaillés plus loin (<a class="ref" href="#ch-X" data-nav="ch-X">X</a>).</p></div>
+<p>Un Apprentissage représente un savoir-faire acquis en cours d'aventure (menuiserie, pièges, rites...), généralement débloqué via un manuel dédié, puis développé par Entraînement (<a class="ref" href="#sec-IV-A" data-nav="sec-IV-A">IV.A</a>). Les 5 systèmes d'Apprentissage actuellement définis sont détaillés plus loin (<a class="ref" href="#ch-XI" data-nav="ch-XI">XI</a>).</p></div>
 </details>
 <details class="accordion" id="sec-I-G">
   <summary><span class="sec-num">I.G</span> Informations diverses</summary>
@@ -887,7 +899,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <ul class="rule-list">
 <li>La Ténacité se gagne principalement de deux manières :</li>
 <li>À chaque échec à un jet de dé, 1 point de Ténacité en compensation (échec = résultat entre 2 et 7 pour la plupart des jets — certains jets, comme l'attaque ou la défense, ont une plage d'échec différente définie par la réussite ou l'échec du jet opposé).</li>
-<li>De nombreuses Capacités offrent des moyens supplémentaires d'en gagner (<a class="ref" href="#ch-VIII" data-nav="ch-VIII">VIII</a>, <a class="ref" href="#ch-IX" data-nav="ch-IX">IX</a>).</li>
+<li>De nombreuses Capacités offrent des moyens supplémentaires d'en gagner (<a class="ref" href="#ch-IX" data-nav="ch-IX">IX</a>, <a class="ref" href="#ch-X" data-nav="ch-X">X</a>).</li>
 </ul></div>
 </details>
 <details class="accordion" id="sec-II-F">
@@ -902,7 +914,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <details class="accordion" id="sec-II-H">
   <summary><span class="sec-num">II.H</span> Jets particuliers</summary>
   <div class="accordion-body"><p>Liste des jets de dé étroitement liés à une règle précise (mais pas limité à cette règle) :</p>
-<div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup><tr><td>FORCE</td><td>Jet d'attaque, selon le type d'arme.</td></tr><tr><td>CONSTITUTION</td><td>Jet pour parer une attaque.</td></tr><tr><td>COURAGE</td><td>Jet pour définir l'ordre de jeu en combat.</td></tr><tr><td>AGILITÉ</td><td>Jet pour esquiver une attaque.</td></tr><tr><td>DEXTÉRITÉ</td><td>Jet d'attaque, selon le type d'arme.</td></tr><tr><td>ENDURANCE</td><td>Jet de regain de Points de Vie, de Mana et d'Énergie au repos, jets séparés (<a class="ref" href="#sec-IV-D" data-nav="sec-IV-D">IV.D</a>).</td></tr><tr><td>PERCEPTION</td><td>Jet pour définir une résistance/sensibilité d'un adversaire à un type de dégât choisi avant le lancé.</td></tr><tr><td>RÉFLEXION</td><td>Jet pour demander conseil au MJ, ou pour évaluer à l'avance (hors combat, avec du matériel d'étude) les résistances/sensibilités d'un type d'adversaire.</td></tr><tr><td>AURA</td><td>Jet pour toutes les Capacités à Mana.</td></tr><tr><td>CHANCE</td><td>Jet pour chercher du butin (<a class="ref" href="#ch-VII" data-nav="ch-VII">VII</a>).</td></tr><tr><td>CARTOGRAPHIE</td><td>Jet pour prévoir un voyage et ses itinéraires (<a class="ref" href="#sec-IV-F" data-nav="sec-IV-F">IV.F</a>).</td></tr><tr><td>SOIN</td><td>Jet pour appliquer l'effet de statut Soin (<a class="ref" href="#sec-V-F" data-nav="sec-V-F">V.F</a>).</td></tr><tr><td>CUISINE, ALCHIMIE, FABRICATION</td><td>Jets pour les artisanats du même nom (<a class="ref" href="#sec-IV-C" data-nav="sec-IV-C">IV.C</a>).</td></tr><tr><td>GÉOLOGIE, BOTANIQUE, CHASSE, PÊCHE</td><td>Jets pour extraire les matériaux équivalents (<a class="ref" href="#sec-IV-B" data-nav="sec-IV-B">IV.B</a>).</td></tr></table></div></div>
+<div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup><tr><td>FORCE</td><td>Jet d'attaque, selon le type d'arme.</td></tr><tr><td>CONSTITUTION</td><td>Jet pour parer une attaque.</td></tr><tr><td>COURAGE</td><td>Jet pour définir l'ordre de jeu en combat.</td></tr><tr><td>AGILITÉ</td><td>Jet pour esquiver une attaque.</td></tr><tr><td>DEXTÉRITÉ</td><td>Jet d'attaque, selon le type d'arme.</td></tr><tr><td>ENDURANCE</td><td>Jet de regain de Points de Vie, de Mana et d'Énergie au repos, jets séparés (<a class="ref" href="#sec-IV-D" data-nav="sec-IV-D">IV.D</a>).</td></tr><tr><td>PERCEPTION</td><td>Jet pour définir une résistance/sensibilité d'un adversaire à un type de dégât choisi avant le lancé.</td></tr><tr><td>RÉFLEXION</td><td>Jet pour demander conseil au MJ, ou pour évaluer à l'avance (hors combat, avec du matériel d'étude) les résistances/sensibilités d'un type d'adversaire.</td></tr><tr><td>AURA</td><td>Jet pour toutes les Capacités à Mana.</td></tr><tr><td>CHANCE</td><td>Jet pour chercher du butin (<a class="ref" href="#ch-VIII" data-nav="ch-VIII">VIII</a>).</td></tr><tr><td>CARTOGRAPHIE</td><td>Jet pour prévoir un voyage et ses itinéraires (<a class="ref" href="#sec-V-A" data-nav="sec-V-A">V.A</a>).</td></tr><tr><td>SOIN</td><td>Jet pour appliquer l'effet de statut Soin (<a class="ref" href="#sec-VI-F" data-nav="sec-VI-F">VI.F</a>).</td></tr><tr><td>CUISINE, ALCHIMIE, FABRICATION</td><td>Jets pour les artisanats du même nom (<a class="ref" href="#sec-IV-C" data-nav="sec-IV-C">IV.C</a>).</td></tr><tr><td>GÉOLOGIE, BOTANIQUE, CHASSE, PÊCHE</td><td>Jets pour extraire les matériaux équivalents (<a class="ref" href="#sec-IV-B" data-nav="sec-IV-B">IV.B</a>).</td></tr></table></div></div>
 </details>
 </section>
 
@@ -956,7 +968,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <summary><span class="sec-num">III.D</span> Points de Mérite</summary>
   <div class="accordion-body"><p>Chaque niveau passé rapporte 2 Points de Mérite (également distribuables en récompense de quête). Deux usages possibles :</p>
 <p>1. AUGMENTER LE MAXIMUM D'ÉNERGIE OU DE MANA 1 Point de Mérite = +1 Énergie ou Mana maximum, au choix.</p>
-<p>2. ACHETER DES CAPACITÉS DANS LES ARBRES DE COMPÉTENCES À partir du Niveau 5. Les Capacités achetables se trouvent dans les Fables (<a class="ref" href="#ch-VIII" data-nav="ch-VIII">VIII</a>), accessibles à tout joueur. Pour débloquer une Capacité, il faut d'abord avoir accès à son Cercle (en ayant acheté la Capacité centrale du Cercle), puis payer son coût en Points de Mérite.</p></div>
+<p>2. ACHETER DES CAPACITÉS DANS LES ARBRES DE COMPÉTENCES À partir du Niveau 5. Les Capacités achetables se trouvent dans les Fables (<a class="ref" href="#ch-IX" data-nav="ch-IX">IX</a>), accessibles à tout joueur. Pour débloquer une Capacité, il faut d'abord avoir accès à son Cercle (en ayant acheté la Capacité centrale du Cercle), puis payer son coût en Points de Mérite.</p></div>
 </details>
 <details class="accordion" id="sec-III-E">
   <summary><span class="sec-num">III.E</span> Niveau 20</summary>
@@ -969,8 +981,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <ul class="rule-list">
 <li>de l'Expérience, en plus des gains habituels de fin de session (<a class="ref" href="#sec-III-A" data-nav="sec-III-A">III.A</a>) ;</li>
 <li>un ou plusieurs Points de Mérite (<a class="ref" href="#sec-III-D" data-nav="sec-III-D">III.D</a>) ;</li>
-<li>un ou plusieurs jets sur le Butin (<a class="ref" href="#ch-VII" data-nav="ch-VII">VII</a>) ;</li>
-<li>un accès à un Apprentissage (<a class="ref" href="#ch-X" data-nav="ch-X">X</a>).</li>
+<li>un ou plusieurs jets sur le Butin (<a class="ref" href="#ch-VIII" data-nav="ch-VIII">VIII</a>) ;</li>
+<li>un accès à un Apprentissage (<a class="ref" href="#ch-XI" data-nav="ch-XI">XI</a>).</li>
 </ul>
 <p>Une quête personnelle se récompense de la même manière ; seule son ampleur, jugée par le MJ, doit en ajuster l'intensité.</p></div>
 </details>
@@ -995,7 +1007,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   
 <details class="accordion" id="sec-IV-A">
   <summary><span class="sec-num">IV.A</span> S'Entraîner</summary>
-  <div class="accordion-body"><p>L'Entraînement permet d'augmenter petit à petit l'efficacité de ses Connaissances (<a class="ref" href="#sec-I-B" data-nav="sec-I-B">I.B</a>), du Maniement de ses armes (<a class="ref" href="#sec-VI-A" data-nav="sec-VI-A">VI.A</a>) et de ses Apprentissages (<a class="ref" href="#ch-X" data-nav="ch-X">X</a>). Il suffit d'un peu de temps libre et d'un dé à 10 ou 12 faces.</p>
+  <div class="accordion-body"><p>L'Entraînement permet d'augmenter petit à petit l'efficacité de ses Connaissances (<a class="ref" href="#sec-I-B" data-nav="sec-I-B">I.B</a>), du Maniement de ses armes (<a class="ref" href="#sec-VII-A" data-nav="sec-VII-A">VII.A</a>) et de ses Apprentissages (<a class="ref" href="#ch-XI" data-nav="ch-XI">XI</a>). Il suffit d'un peu de temps libre et d'un dé à 10 ou 12 faces.</p>
 <ul class="rule-list">
 <li>Un personnage peut s'entraîner à condition de disposer d'au moins 1 heure libre à chaque fois, d'être apte à s'entraîner, et d'avoir le matériel nécessaire si besoin.</li>
 <li>Pour chaque Entraînement, lancez 1D10.</li>
@@ -1033,7 +1045,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </details>
 <details class="accordion" id="sec-IV-C">
   <summary><span class="sec-num">IV.C</span> Faire de l'artisanat</summary>
-  <div class="accordion-body"><p>Trois Connaissances permettent d'élaborer des objets : Alchimie, Cuisine et Fabrication. N'importe quel joueur peut les utiliser avec un jet de dé et quelques ressources, produisant une potion, un plat, ou un objet à Bonus d'Opportunité. Les objets précis listés en <a class="ref" href="#sec-VI-D" data-nav="sec-VI-D">VI.D</a> nécessitent chacun leur Recette (voir Recettes ci-dessous) : sans elle, ils ne peuvent tout simplement pas être fabriqués.</p>
+  <div class="accordion-body"><p>Trois Connaissances permettent d'élaborer des objets : Alchimie, Cuisine et Fabrication. N'importe quel joueur peut les utiliser avec un jet de dé et quelques ressources, produisant une potion, un plat, ou un objet à Bonus d'Opportunité. Les objets précis listés en <a class="ref" href="#sec-VII-D" data-nav="sec-VII-D">VII.D</a> nécessitent chacun leur Recette (voir Recettes ci-dessous) : sans elle, ils ne peuvent tout simplement pas être fabriqués.</p>
 <div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup>
 <tr>
 <td>1 à 7</td><td>Échec de l'artisanat, matériaux perdus.</td>
@@ -1130,17 +1142,17 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <h4 class="subhead">Fabrication d'équipements</h4>
 <p>Les règles habituelles de Fabrication s'appliquent aux armes et armures, avec quelques particularités.</p>
 <p>LES ARMES</p>
-<p>Fabriquer une arme précise (<a class="ref" href="#sec-VI-D" data-nav="sec-VI-D">VI.D</a>) nécessite d'en connaître la Recette. Une arme ainsi fabriquée n'a par défaut aucun bonus ni Capacité spéciale (contrairement à certaines armes trouvées ou achetées) : un simple jet de Fabrication réussi, avec destruction des matériaux requis par la Recette, suffit à la produire.</p>
+<p>Fabriquer une arme précise (<a class="ref" href="#sec-VII-D" data-nav="sec-VII-D">VII.D</a>) nécessite d'en connaître la Recette. Une arme ainsi fabriquée n'a par défaut aucun bonus ni Capacité spéciale (contrairement à certaines armes trouvées ou achetées) : un simple jet de Fabrication réussi, avec destruction des matériaux requis par la Recette, suffit à la produire.</p>
 <p>Une fois en possession d'une arme (fabriquée ou non), il est possible d'y ajouter ou remplacer un affixe (2 maximum) via un jet d'Alchimie réussi utilisant un Entretien d'Arme : un affixe aléatoire est alors ajouté ou en remplace un autre.</p>
 <p>LES ARMURES</p>
-<p>Il existe 3 Recettes d'armure : légère, moyenne et lourde. Fabriquer une pièce d'armure nécessite d'en connaître la Recette correspondante, et de choisir l'emplacement visé (casque, épaulières, torse...). Une fois fabriquée, la pièce ne porte aucun bonus de Statistique : elle ne confère que le bonus passif de sa Classe d'armure — légère, moyenne ou lourde (<a class="ref" href="#sec-VI-B" data-nav="sec-VI-B">VI.B</a>).</p>
+<p>Il existe 3 Recettes d'armure : légère, moyenne et lourde. Fabriquer une pièce d'armure nécessite d'en connaître la Recette correspondante, et de choisir l'emplacement visé (casque, épaulières, torse...). Une fois fabriquée, la pièce ne porte aucun bonus de Statistique : elle ne confère que le bonus passif de sa Classe d'armure — légère, moyenne ou lourde (<a class="ref" href="#sec-VII-B" data-nav="sec-VII-B">VII.B</a>).</p>
 <p>Comme pour les affixes d'arme, ajouter ou améliorer un bonus de Statistique nécessite ensuite de connaître la Recette de la Statistique concernée, puis de réaliser un nouveau jet de Fabrication. Une pièce d'armure ne peut porter qu'un seul bonus de Statistique à la fois :</p>
 <ul class="rule-list">
 <li>Si la pièce n'en porte encore aucun, ou pour en changer, le bonus appliqué (remplaçant l'éventuel bonus existant) est de +0,5 dans la Statistique choisie.</li>
 <li>Si la pièce porte déjà un bonus dans cette même Statistique, un nouveau jet réussi avec la Recette associée l'améliore de +0,1 supplémentaire au lieu de le remplacer.</li>
 </ul>
 <h4 class="subhead">Recettes</h4>
-<p>Une Recette se trouve dans l'environnement, s'achète ou se gagne en récompense, comme n'importe quel objet. Elle est nécessaire pour fabriquer un objet précis (<a class="ref" href="#sec-VI-D" data-nav="sec-VI-D">VI.D</a>) avec l'Alchimie, la Cuisine ou la Fabrication.</p></div>
+<p>Une Recette se trouve dans l'environnement, s'achète ou se gagne en récompense, comme n'importe quel objet. Elle est nécessaire pour fabriquer un objet précis (<a class="ref" href="#sec-VII-D" data-nav="sec-VII-D">VII.D</a>) avec l'Alchimie, la Cuisine ou la Fabrication.</p></div>
 </details>
 <details class="accordion" id="sec-IV-D">
   <summary><span class="sec-num">IV.D</span> Se reposer</summary>
@@ -1151,8 +1163,14 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <summary><span class="sec-num">IV.E</span> Manger</summary>
   <div class="accordion-body"><p>Contrairement aux potions (utilisables rapidement, y compris en combat), manger un plat prend une heure. Un plat peut être consommé par plusieurs personnes en même temps — une bonne occasion de partager un repas de groupe autour du feu durant un repos.</p></div>
 </details>
-<details class="accordion" id="sec-IV-F">
-  <summary><span class="sec-num">IV.F</span> Voyages</summary>
+</section>
+
+<section class="chapter-panel" id="ch-V" data-chapter="V">
+  <h2 class="chapter-title">Action</h2>
+  <div class="chapter-intro"><p>Voyager, discuter, franchir un obstacle : ce chapitre regroupe ce que les joueurs entreprennent au fil de l'aventure, en dehors des combats.</p></div>
+  
+<details class="accordion" id="sec-V-A">
+  <summary><span class="sec-num">V.A</span> Voyages</summary>
   <div class="accordion-body"><p>Avant un long trajet, le MJ peut demander un jet de Cartographie pour en définir les prévisions et élargir le choix d'itinéraire. Un trajet déjà parcouru par le groupe ne nécessite pas de nouveau jet — une simple ellipse suffit (en gardant à l'esprit que le trajet doit rester possible selon les conditions : une falaise escaladée à pied ne devient pas franchissable avec des montures).</p>
 <div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup>
 <tr class="tbl-subhead"><td colspan="2">Résultat du jet de Cartographie :</td></tr>
@@ -1200,22 +1218,40 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </table></div>
 <div class="loot-gen" id="gen-voyage"></div></div>
 </details>
-<details class="accordion" id="sec-IV-G">
-  <summary><span class="sec-num">IV.G</span> Sujet de conversation</summary>
+<details class="accordion" id="sec-V-B">
+  <summary><span class="sec-num">V.B</span> Sujet de conversation</summary>
   <div class="accordion-body"><p>Lors d'une discussion avec un PNJ, un joueur peut proposer au MJ d' orienter la conversation vers un sujet précis, en s'appuyant sur une Connaissance de son choix (Culture, Art de la Guerre, Pêche, Chasse...), pour tenter d'améliorer son rapport avec ce personnage — ou, à l'inverse, risquer de le détériorer.</p>
 <p>Comme pour un Bonus d'Opportunité (<a class="ref" href="#sec-II-F" data-nav="sec-II-F">II.F</a>), c'est au joueur de proposer le sujet et la Connaissance concernée : ce n'est jamais au MJ de le lui suggérer.</p>
 <p>Le MJ juge d'abord si le sujet choisi est pertinent pour CE PNJ en particulier, selon son rôle et sa personnalité. Un sujet hors de propos n'a alors aucun effet, quel que soit le résultat du jet (parler Pêche à un roi qui n'en a rien à faire ne le rendra ni plus ni moins amical). Si le sujet est pertinent, le joueur réalise un jet de la Connaissance choisie, interprété selon les 5 paliers habituels (<a class="ref" href="#sec-II-A" data-nav="sec-II-A">II.A</a>) : un échec peut détériorer la relation, une réussite l'améliorer, une Réussite Critique révélant parfois un intérêt du PNJ jusque-là inconnu des joueurs (que le MJ peut alors réutiliser dans de futures interactions).</p></div>
 </details>
+<details class="accordion" id="sec-V-C">
+  <summary><span class="sec-num">V.C</span> Péripéties</summary>
+  <div class="accordion-body"><p>Une péripétie représente un obstacle court : escalade, traversée, fuite, poursuite... L'obstacle est toujours franchi, mais parfois à un certain prix.</p>
+<p>Le MJ indique la Statistique ou la Connaissance adaptée. Le joueur peut en proposer une autre si son approche est pertinente. Elle est utilisée pour tous les jets de la péripétie. Chaque joueur concerné réalise sa propre péripétie.</p>
+<p>Après chaque jet, le joueur choisit :</p>
+<div class="term-block"><span class="term-label">CONCLURE</span> <span class="term-body">Il applique l'effet du jet et franchit l'obstacle.</span></div>
+<div class="term-block"><span class="term-label">RETENTER</span> <span class="term-body">Il ignore l'effet du jet et réalise le suivant, plus risqué.</span></div>
+<p>Un Échec Critique ou le 3e jet conclut toujours la péripétie.</p>
+<div class="tbl-wrap"><table class="rule-table tbl-jets">
+<tr class="tbl-headrow"><th>Résultat</th><th>1er jet</th><th>2e jet</th><th>3e jet</th></tr>
+<tr><td>1</td><td>-30 PV</td><td>-60 PV</td><td>-90 PV</td></tr>
+<tr><td>2 à 7</td><td>-20 PV</td><td>-40 PV</td><td>-60 PV</td></tr>
+<tr><td>8 à 13</td><td>-10 PV</td><td>-20 PV</td><td>-30 PV</td></tr>
+<tr><td>14 à 19</td><td>Aucun effet</td><td>Aucun effet</td><td>Aucun effet</td></tr>
+<tr><td>20</td><td>+5 Ténacité</td><td>+10 Ténacité</td><td>+15 Ténacité</td></tr>
+</table></div>
+<p>Exemple : un joueur escalade une falaise. Son 1er jet affiche 11 : plutôt que de perdre 10 PV, il retente. Son 2e affiche 5 : il risque maintenant 40 PV, et retente encore. Son 3e affiche 17 : il atteint le sommet sans une égratignure.</p></div>
+</details>
 </section>
 
-<section class="chapter-panel" id="ch-V" data-chapter="V">
+<section class="chapter-panel" id="ch-VI" data-chapter="VI">
   <h2 class="chapter-title">Combat</h2>
   <div class="chapter-intro"><p>Il est fort probable que de nombreux ennemis fassent face aux joueurs lors de leurs aventures. Les uns après les autres, les personnages pourront attaquer, se défendre et utiliser divers objets dans le but d'éliminer la menace.</p>
-<p>Avant toute chose, chaque joueur réalise un jet de Courage afin de déterminer l'ordre dans lequel ils joueront (<a class="ref" href="#sec-V-B" data-nav="sec-V-B">V.B</a>).</p>
+<p>Avant toute chose, chaque joueur réalise un jet de Courage afin de déterminer l'ordre dans lequel ils joueront (<a class="ref" href="#sec-VI-B" data-nav="sec-VI-B">VI.B</a>).</p>
 <p>Il ne faut pas oublier que, très souvent, les actions des joueurs lors d'un tour de table se déroulent presque simultanément. Une bonne habitude consiste à résumer l'entièreté des événements à la fin d'un tour de table.</p></div>
   
-<details class="accordion" id="sec-V-A">
-  <summary><span class="sec-num">V.A</span> Les Points de Vie en combat</summary>
+<details class="accordion" id="sec-VI-A">
+  <summary><span class="sec-num">VI.A</span> Les Points de Vie en combat</summary>
   <div class="accordion-body"><h4 class="subhead">Pour les joueurs</h4>
 <p>Rappel (<a class="ref" href="#sec-II-C" data-nav="sec-II-C">II.C</a>) : les PV du joueur déterminent à la fois son état de santé et le plafond de bonus qu'il peut attribuer à ses jets. Sous les 10 PV, il devient inconscient ; à 0 PV, il meurt.</p>
 <h4 class="subhead">Pour les ennemis</h4>
@@ -1227,8 +1263,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </ul>
 <p>Cette fourchette laisse au MJ une marge de manœuvre pour jauger la durée et la difficulté du combat, sans pour autant l'enfermer dans des PV strictement fixes. Seul le MJ a accès aux PV des adversaires.</p></div>
 </details>
-<details class="accordion" id="sec-V-B">
-  <summary><span class="sec-num">V.B</span> Ordre de jeu</summary>
+<details class="accordion" id="sec-VI-B">
+  <summary><span class="sec-num">VI.B</span> Ordre de jeu</summary>
   <div class="accordion-body"><p>Chaque joueur et chaque adversaire réalisent un jet de Courage au début du combat pour déterminer l'ordre des tours. Les adversaires n'ont par défaut aucun bonus/malus de Courage, sauf si le MJ juge pertinent de leur en attribuer un.</p>
 <p>Exemple : 2 joueurs affrontent 3 adversaires (dont un chef). Joueur A : 17+2=19. Joueur B : 8-1=7. Adversaire A : 20. Adversaire B : 3. Chef : 6+4=10. Ordre de jeu : Adversaire A (20) — Joueur A (19) — Chef (10) — Joueur B (7) — Adversaire B (3).</p>
 <ul class="rule-list">
@@ -1237,27 +1273,27 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <li>Égalité entre un joueur et un adversaire : avantage au joueur, sauf si le MJ juge pertinent de le donner à l'adversaire.</li>
 </ul></div>
 </details>
-<details class="accordion" id="sec-V-C">
-  <summary><span class="sec-num">V.C</span> Préparer un adversaire</summary>
+<details class="accordion" id="sec-VI-C">
+  <summary><span class="sec-num">VI.C</span> Préparer un adversaire</summary>
   <div class="accordion-body"><p>Avant un combat, le Maître du Jeu doit avoir en tête quelques statistiques de ses adversaires, gardées cachées des joueurs à moins qu'ils aient mené des recherches préalables :</p>
 <ul class="rule-list">
-<li>PV minimum et maximum (<a class="ref" href="#sec-V-A" data-nav="sec-V-A">V.A</a>).</li>
-<li>Résistances aux types de dégâts (<a class="ref" href="#sec-V-E" data-nav="sec-V-E">V.E</a>). Ex. : un mammouth est Résistant aux dégâts Contondants, Neutre aux Tranchants et aux Perçants — sauf sur le crâne, Neutre aussi aux Contondants.</li>
+<li>PV minimum et maximum (<a class="ref" href="#sec-VI-A" data-nav="sec-VI-A">VI.A</a>).</li>
+<li>Résistances aux types de dégâts (<a class="ref" href="#sec-VI-E" data-nav="sec-VI-E">VI.E</a>). Ex. : un mammouth est Résistant aux dégâts Contondants, Neutre aux Tranchants et aux Perçants — sauf sur le crâne, Neutre aussi aux Contondants.</li>
 <li>Bonus d'esquive et de parade (une sorte d'Agilité/Constitution propre à l'adversaire, généralement 0/0). Ex. : un chevalier en armure au grand bouclier peut avoir -3 en Agilité et +3 en Constitution.</li>
 <li>Dégâts principaux selon la sévérité des attaques possibles : Attaque simple        : 20 + 1D10 de dégâts Attaque conséquente   : 30 + 1D10 de dégâts Attaque violente      : 40 + 1D10 de dégâts Au-delà, si nécessaire : 50 + 1D10, 60 + 1D10, etc., par paliers de 10.</li>
 </ul></div>
 </details>
-<details class="accordion" id="sec-V-D">
-  <summary><span class="sec-num">V.D</span> Les tours de jeu</summary>
-  <div class="accordion-body"><p>Durant son tour, un joueur dispose d'1 action Longue et d'1 action Courte (l'action longue peut être remplacée par une courte si besoin). Si le joueur interagit avec un adversaire, son tour se termine aussitôt après cette action pour laisser une réaction à la cible — sauf si elle n'en est pas consciente, ou qu'elle est À Terre ou Déséquilibrée (<a class="ref" href="#sec-V-F" data-nav="sec-V-F">V.F</a>).</p>
+<details class="accordion" id="sec-VI-D">
+  <summary><span class="sec-num">VI.D</span> Les tours de jeu</summary>
+  <div class="accordion-body"><p>Durant son tour, un joueur dispose d'1 action Longue et d'1 action Courte (l'action longue peut être remplacée par une courte si besoin). Si le joueur interagit avec un adversaire, son tour se termine aussitôt après cette action pour laisser une réaction à la cible — sauf si elle n'en est pas consciente, ou qu'elle est À Terre ou Déséquilibrée (<a class="ref" href="#sec-VI-F" data-nav="sec-VI-F">VI.F</a>).</p>
 <p>Exemple : un joueur qui débute son tour en attaquant n'a pas de seconde action, et l'adversaire a droit à une réaction. Mais s'il l'attaque dans le dos par surprise, il conserve sa seconde action.</p>
 <h4 class="subhead">Action longue</h4>
 <ul class="rule-list">
-<li>Attaquer un adversaire (<a class="ref" href="#sec-V-E" data-nav="sec-V-E">V.E</a>)</li>
+<li>Attaquer un adversaire (<a class="ref" href="#sec-VI-E" data-nav="sec-VI-E">VI.E</a>)</li>
 <li>Utiliser un objet de son inventaire hors emplacement rapide</li>
 <li>Changer d'arme</li>
 <li>Se déplacer sur une grande distance (jet d'Endurance : nombre de cases = résultat - 10, min. 3, max. 10 ; 3 cases fixes sur Échec Critique, 10 sur Réussite Critique)</li>
-<li>Soigner (jet de Soin) (<a class="ref" href="#sec-V-F" data-nav="sec-V-F">V.F</a>)</li>
+<li>Soigner (jet de Soin) (<a class="ref" href="#sec-VI-F" data-nav="sec-VI-F">VI.F</a>)</li>
 <li>Utiliser un Manuscrit hors emplacement rapide</li>
 <li>Saisir un adversaire — ne termine pas le tour (jet de Constitution : déséquilibre en cas de réussite, met à terre en cas de critique ; une arme à deux mains ne peut pas attaquer un adversaire saisi)</li>
 <li>Recharger une arme à distance si les munitions sont hors d'un emplacement rapide</li>
@@ -1280,12 +1316,12 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <li>Se libérer d'un adversaire (jet de Constitution : échec = fin du tour, critique = adversaire déséquilibré)</li>
 <li>Désarmer un adversaire (jet de Dextérité, réaction adverse pour l'en empêcher ; ne termine pas le tour du joueur sur critique)</li>
 </ul>
-<p>Le tour d'un ennemi suit exactement les mêmes règles qu'un joueur, avec les mêmes bonus d'arme (<a class="ref" href="#sec-VI-A" data-nav="sec-VI-A">VI.A</a>).</p></div>
+<p>Le tour d'un ennemi suit exactement les mêmes règles qu'un joueur, avec les mêmes bonus d'arme (<a class="ref" href="#sec-VII-A" data-nav="sec-VII-A">VII.A</a>).</p></div>
 </details>
-<details class="accordion" id="sec-V-E">
-  <summary><span class="sec-num">V.E</span> Les attaques</summary>
+<details class="accordion" id="sec-VI-E">
+  <summary><span class="sec-num">VI.E</span> Les attaques</summary>
   <div class="accordion-body"><p>Une attaque se déroule en 3 étapes :</p>
-<p>1. LE JET D'ATTAQUE Après une description de l'attaque, jet de Force ou de Dextérité selon le type d'arme (<a class="ref" href="#sec-VI-A" data-nav="sec-VI-A">VI.A</a>).</p>
+<p>1. LE JET D'ATTAQUE Après une description de l'attaque, jet de Force ou de Dextérité selon le type d'arme (<a class="ref" href="#sec-VII-A" data-nav="sec-VII-A">VII.A</a>).</p>
 <p>2. LA DÉFENSE DE L'ADVERSAIRE Le MJ réalise un jet d'esquive ou de parade pour l'adversaire (avec bonus éventuel). Étape ignorée si l'adversaire n'a pas conscience de l'attaque — l'attaque touche alors automatiquement.</p>
 <p>3. LE CALCUL DES DÉGÂTS Comparez le résultat de la défense à celui de l'attaque :</p>
 <ul class="rule-list">
@@ -1294,7 +1330,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </ul>
 <p>Une arme utilisée d'une manière secondaire (ex. : une épée tenue par la lame pour frapper du plat comme une masse) inflige automatiquement -50% de dégâts (arrondi à l'inférieur) — à utiliser avec discernement, selon les résistances de l'adversaire aux différents types de dégâts.</p>
 <p>Les jets du MJ, ainsi que les PV de l'adversaire, restent en règle générale cachés des joueurs.</p>
-<p>Lorsque c'est un adversaire qui initie une attaque, le processus reste le même, et c'est au joueur de réaliser une action courte en réponse à cette interaction. Les dégâts infligés en cas de défense échouée sont en fonction de la sévérité de l'attaque (<a class="ref" href="#sec-V-C" data-nav="sec-V-C">V.C</a>).</p>
+<p>Lorsque c'est un adversaire qui initie une attaque, le processus reste le même, et c'est au joueur de réaliser une action courte en réponse à cette interaction. Les dégâts infligés en cas de défense échouée sont en fonction de la sévérité de l'attaque (<a class="ref" href="#sec-VI-C" data-nav="sec-VI-C">VI.C</a>).</p>
 <h4 class="subhead">Sensibilités et résistances</h4>
 <p>Une attaque inflige par défaut des dégâts Tranchants, Contondants ou Perçants selon l'arme utilisée. Selon la constitution ou l'armure de l'adversaire, et l'endroit visé, ces dégâts peuvent être modifiés :</p>
 <div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup><tr><td>SENSIBLE</td><td>+100% de dégâts. (Ex. : un squelette est sensible aux dégâts Contondants.)</td></tr><tr><td>NEUTRE</td><td>Aucune modification — c'est le cas par défaut.</td></tr><tr><td>RÉSISTANT</td><td>-50% de dégâts, arrondi à l'inférieur. (Ex. : un squelette est résistant aux dégâts Perçants.)</td></tr><tr><td>INSENSIBLE</td><td>Aucun dégât. (Ex. : un slime est insensible aux dégâts Perçants.)</td></tr></table></div>
@@ -1303,8 +1339,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <h4 class="subhead">Réussite Critique à l'attaque</h4>
 <p>Une Réussite Critique dès la première étape résout l'attaque sans aucun jet supplémentaire : elle touche, la défense adverse échoue et aucune action courte n'est envisageable en réponse, les dégâts sont maximaux pour l'arme utilisée, et l'adversaire est considéré Sensible à cette attaque.</p></div>
 </details>
-<details class="accordion" id="sec-V-F">
-  <summary><span class="sec-num">V.F</span> Les effets de statut</summary>
+<details class="accordion" id="sec-VI-F">
+  <summary><span class="sec-num">VI.F</span> Les effets de statut</summary>
   <div class="accordion-body"><p>Un joueur ou un PNJ peut voir son état physique changer en cours de partie. Le MJ décide quand un effet cesse de s'appliquer, selon la situation.</p>
 <div class="term-block"><span class="term-label">INCONSCIENT</span> <span class="term-body">Ne peut plus rien faire. Survient automatiquement sous 10 PV.</span></div>
 <div class="term-block"><span class="term-label">À TERRE</span> <span class="term-body">Ne peut pas se déplacer ; -5 sur toute action impliquant un mouvement. Transformable en "Déséquilibré" pour 1 action courte, ou annulable pour 1 action longue. Interagir avec un adversaire À Terre ne termine pas automatiquement le tour du joueur.</span></div>
@@ -1316,12 +1352,12 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </details>
 </section>
 
-<section class="chapter-panel" id="ch-VI" data-chapter="VI">
+<section class="chapter-panel" id="ch-VII" data-chapter="VII">
   <h2 class="chapter-title">Équipement</h2>
   <div class="chapter-intro"></div>
   
-<details class="accordion" id="sec-VI-A">
-  <summary><span class="sec-num">VI.A</span> Armes et Maniement</summary>
+<details class="accordion" id="sec-VII-A">
+  <summary><span class="sec-num">VII.A</span> Armes et Maniement</summary>
   <div class="accordion-body"><p>Un personnage peut posséder jusqu'à 3 armes, mais n'en équiper que 2 à une main ou 1 à deux mains simultanément. Changer pour une arme non équipée en combat coûte une action longue.</p>
 <p>Chaque arme possède une Classe et un Type (ex. : un sabre relève de la Classe "Armes légères", Type "Épée à une main" — voir tableau plus bas), ainsi qu'un jet de dégâts propre (généralement lié à sa Classe), et parfois un Affixe.</p>
 <h4 class="subhead">Passifs liés au maniement</h4>
@@ -1365,7 +1401,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup><tr class="tbl-headrow"><th colspan="2">ARMES À DÉTONATION <span class="tbl-head-meta">(1D10, 2 mains)</span></th></tr><tr><td>Détonateurs légers</td><td>Dextérité</td></tr><tr><td>Détonateurs lourds</td><td>Dextérité</td></tr></table></div>
 <div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup><tr class="tbl-headrow"><th colspan="2">ARMES DE JET <span class="tbl-head-meta">(1D8+1, 1 main)</span></th></tr><tr><td>Javelots</td><td>Dextérité</td></tr><tr><td>Lames de jet</td><td>Dextérité</td></tr><tr><td>Masses de jet</td><td>Force</td></tr></table></div>
 <div class="term-block"><span class="term-label">ARMES EXOTIQUES</span> <span class="term-body">Toute arme trop originale pour entrer dans les catégories ci-dessus nécessite la création d'une Classe et d'un Type propres, à la charge du Maître du Jeu.</span></div>
-<p>En combat, selon la manière d'attaquer, l'arme inflige des dégâts Tranchants, Contondants ou Perçants — ce qui peut être décisif face à un adversaire aux sensibilités particulières (<a class="ref" href="#sec-V-E" data-nav="sec-V-E">V.E</a>).</p>
+<p>En combat, selon la manière d'attaquer, l'arme inflige des dégâts Tranchants, Contondants ou Perçants — ce qui peut être décisif face à un adversaire aux sensibilités particulières (<a class="ref" href="#sec-VI-E" data-nav="sec-VI-E">VI.E</a>).</p>
 <h4 class="subhead">Affixes</h4>
 <p>Les Affixes sont des effets supplémentaires dont peut bénéficier certaines armes plus puissantes.</p>
 <div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup>
@@ -1410,8 +1446,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <tr class="tbl-subhead"><td colspan="2">de jeu au tour suivant (non obligatoire).</td></tr>
 </table></div></div>
 </details>
-<details class="accordion" id="sec-VI-B">
-  <summary><span class="sec-num">VI.B</span> Armures et vêtements</summary>
+<details class="accordion" id="sec-VII-B">
+  <summary><span class="sec-num">VII.B</span> Armures et vêtements</summary>
   <div class="accordion-body"><p>Un personnage possède 7 emplacements d'armure disponibles à la fois :</p>
 <p>Tête, Épaules, Bras, Torse, Hanches, Jambes, Pieds.</p>
 <p>Les pièces équipées confèrent en général un bonus passif à une Statistique (entre +0,5 et +1) : il faut donc l'inscrire dans la colonne Passifs correspondante.</p>
@@ -1431,18 +1467,18 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <p>Certaines pièces offrent parfois d'autres avantages (emplacement rapide supplémentaire, bonus de Connaissance...) et peuvent ainsi n'avoir ni bonus de Statistique ni Catégorie d'armure.</p>
 <p>Bijoux et autres attirails se placent directement dans la sacoche et transmettent leurs effets sans occuper d'emplacement de vêtement dédié.</p></div>
 </details>
-<details class="accordion" id="sec-VI-C">
-  <summary><span class="sec-num">VI.C</span> Sacoche et emplacements rapides</summary>
+<details class="accordion" id="sec-VII-C">
+  <summary><span class="sec-num">VII.C</span> Sacoche et emplacements rapides</summary>
   <div class="accordion-body"><p>La Sacoche contient jusqu'à 23 objets différents. Un objet trop volumineux peut occuper plusieurs emplacements, voire être refusé par le MJ — sans pour autant appliquer une simulation stricte du poids, afin de ne pas freiner l'exploration et la collecte.</p>
-<p>Parmi ces objets, certains peuvent être cochés pour être assignés à un Emplacement rapide, permettant de les utiliser en action courte durant un combat sans fouiller le sac. Un joueur ne dispose que d'1 seul Emplacement rapide au départ (des équipements peuvent en offrir davantage) (<a class="ref" href="#sec-VI-B" data-nav="sec-VI-B">VI.B</a>, <a class="ref" href="#sec-VI-D" data-nav="sec-VI-D">VI.D</a>). Les objets assignés peuvent être changés librement hors combat.</p>
+<p>Parmi ces objets, certains peuvent être cochés pour être assignés à un Emplacement rapide, permettant de les utiliser en action courte durant un combat sans fouiller le sac. Un joueur ne dispose que d'1 seul Emplacement rapide au départ (des équipements peuvent en offrir davantage) (<a class="ref" href="#sec-VII-B" data-nav="sec-VII-B">VII.B</a>, <a class="ref" href="#sec-VII-D" data-nav="sec-VII-D">VII.D</a>). Les objets assignés peuvent être changés librement hors combat.</p>
 <h4 class="subhead">Le pool de ressources commun</h4>
 <p>Les matériaux bruts récoltés (Bois, Poisson blanc, Pierre précieuse, et tout autre matériau obtenu via Botanique, Géologie, Pêche ou Chasse) (<a class="ref" href="#sec-IV-B" data-nav="sec-IV-B">IV.B</a>) ne rejoignent PAS la Sacoche individuelle par défaut : ils vont dans un pool de ressources commun à tout le groupe, librement accessible à chaque joueur et ne consommant aucun emplacement de Sacoche.</p>
 <p>Si un joueur souhaite exceptionnellement garder un matériau pour lui seul, sans le partager avec le groupe, il le note dans sa propre Sacoche : celle-ci occupe alors 1 emplacement par TYPE de matériau différent (et non par unité — accumuler plusieurs unités d'un même type gardé en privé ne coûte toujours qu'1 emplacement).</p></div>
 </details>
-<details class="accordion" id="sec-VI-D">
-  <summary><span class="sec-num">VI.D</span> Liste d'objets</summary>
+<details class="accordion" id="sec-VII-D">
+  <summary><span class="sec-num">VII.D</span> Liste d'objets</summary>
   <div class="accordion-body"><p>Variété non exhaustive des objets trouvables ou fabricables, avec leurs recettes d'artisanat (<a class="ref" href="#sec-IV-C" data-nav="sec-IV-C">IV.C</a>) et leurs prix moyens à l'achat comme à la revente.</p>
-<p>Légende : P. = Pièces Métal.p = Métal précieux     Roche.v = Roche volcanique Métal.s = Métal simple       Pierre.p = Pierre précieuse Cuir    = Peau/Cuir          Poudre  = Poudre de roche Os, Griffe, Écorce, Bois, Fibre, Sève, Écaille, Huile, Fleurs, Feuilles, Arête, Rocaille = matériaux bruts (<a class="ref" href="#ch-VII" data-nav="ch-VII">VII</a>).</p>
+<p>Légende : P. = Pièces Métal.p = Métal précieux     Roche.v = Roche volcanique Métal.s = Métal simple       Pierre.p = Pierre précieuse Cuir    = Peau/Cuir          Poudre  = Poudre de roche Os, Griffe, Écorce, Bois, Fibre, Sève, Écaille, Huile, Fleurs, Feuilles, Arête, Rocaille = matériaux bruts (<a class="ref" href="#ch-VIII" data-nav="ch-VIII">VIII</a>).</p>
 <h4 class="subhead">CUISINE</h4>
 <div class="item-card"><div class="item-head"><span class="item-name">PÂTISSERIE VIVIFIANTE</span></div><ul class="item-details"><li>Effet : Bonus de +5 au jet de regain de PV naturel</li><li>Achat 20 P. / Vente 15 P.</li><li>Recette : 2 Féculents, 2 Viandes rouges, 2 Fruits</li></ul></div>
 <div class="item-card"><div class="item-head"><span class="item-name">PÂTISSERIE ÉNERGISANTE</span></div><ul class="item-details"><li>Effet : Bonus de +5 au jet de regain d'Énergie naturel</li><li>Achat 20 P. / Vente 15 P.</li><li>Recette : 2 Féculents, 2 Poissons carnassiers, 2 Légumes</li></ul></div>
@@ -1519,19 +1555,19 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <div class="item-card"><div class="item-head"><span class="item-name">MATÉRIEL D'AVENTURE</span><span class="item-meta">Effet : +1,5 en Natation, Escalade,</span></div><ul class="item-details"><li>Cartographie, Navigation ou Équitation (usage unique)</li><li>Achat 15 P. / Vente 10 P. — Recette : 1 Écorce, 1 Métal simple, 1 Cuir</li></ul></div>
 <div class="item-card"><div class="item-head"><span class="item-name">MATÉRIEL DE SAVOIR</span><span class="item-meta">Effet : +1,5 en Dressage, Soin, Spiritualité,</span></div><ul class="item-details"><li>Art de la Guerre, Roublardise ou Culture (usage unique)</li><li>Achat 15 P. / Vente 10 P. — Recette : 1 Fibre, 1 Métal simple, 1 Os</li></ul></div></div>
 </details>
-<details class="accordion" id="sec-VI-E">
-  <summary><span class="sec-num">VI.E</span> Les Manuscrits</summary>
-  <div class="accordion-body"><p>Un Manuscrit est un objet consommable, à usage unique, qui contient une Capacité Active ou Contrôlable — n'importe laquelle des Capacités INNÉES des 18 Classes (<a class="ref" href="#ch-IX" data-nav="ch-IX">IX</a>), à l'exception des Passives. Cela permet à n'importe quel personnage de bénéficier ponctuellement d'une Capacité qui n'est pas la sienne, sans en posséder la Classe.</p>
+<details class="accordion" id="sec-VII-E">
+  <summary><span class="sec-num">VII.E</span> Les Manuscrits</summary>
+  <div class="accordion-body"><p>Un Manuscrit est un objet consommable, à usage unique, qui contient une Capacité Active ou Contrôlable — n'importe laquelle des Capacités INNÉES des 18 Classes (<a class="ref" href="#ch-X" data-nav="ch-X">X</a>), à l'exception des Passives. Cela permet à n'importe quel personnage de bénéficier ponctuellement d'une Capacité qui n'est pas la sienne, sans en posséder la Classe.</p>
 <p>Utiliser un Manuscrit revient à activer la Capacité qu'il contient une seule fois : le lecteur en paie le coût habituel (Mana ou Énergie) et réalise le jet de dé associé, avec son propre bonus dans la Statistique ou l'Aptitude concernée. L'effet se résout selon les paliers habituels de cette Capacité. Le Manuscrit est consommé après cette unique utilisation, que le jet réussisse ou non.</p></div>
 </details>
 </section>
 
-<section class="chapter-panel" id="ch-VII" data-chapter="VII">
+<section class="chapter-panel" id="ch-VIII" data-chapter="VIII">
   <h2 class="chapter-title">Butin</h2>
   <div class="chapter-intro"><p>Au cours de leurs aventures, les joueurs récoltent régulièrement équipements et matériaux — sur un cadavre, dans un coffre, en cadeau d'un PNJ. Un jet de Chance (éventuellement complété par d'autres jets du MJ) détermine ce qui est trouvé. Les résultats s'améliorent avec le niveau du personnage.</p></div>
   
-<details class="accordion" id="sec-VII-0">
-  <summary><span class="sec-num">VII.0</span> Type de butin</summary>
+<details class="accordion" id="sec-VIII-0">
+  <summary><span class="sec-num">VIII.0</span> Type de butin</summary>
   <div class="accordion-body"><p>Le joueur choisi d'abord 4 des 8 Types de butin suivants, puis le MJ tire un résultat aléatoire parmi eux pour déterminer lequel s'applique (ou le MJ choisit directement selon la situation). Ensuite, le joueur réalise son jet de Chance.</p>
 <div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup>
 <tr><td>1</td><td>Pièces</td></tr>
@@ -1544,13 +1580,13 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <tr><td>8</td><td>Manuscrits</td></tr>
 </table></div></div>
 </details>
-<details class="accordion" id="sec-VII-1">
-  <summary><span class="sec-num">VII.1</span> Pièces</summary>
+<details class="accordion" id="sec-VIII-1">
+  <summary><span class="sec-num">VIII.1</span> Pièces</summary>
   <div class="accordion-body"><p>Le joueur reçoit autant de Pièces que son jet de Chance + son niveau. Exemple : niveau 8, jet de Chance de 15 → 23 Pièces.</p>
 <div class="loot-gen" id="gen-pieces"></div></div>
 </details>
-<details class="accordion" id="sec-VII-2">
-  <summary><span class="sec-num">VII.2</span> Matériaux</summary>
+<details class="accordion" id="sec-VIII-2">
+  <summary><span class="sec-num">VIII.2</span> Matériaux</summary>
   <div class="accordion-body"><div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup>
 <tr class="tbl-subhead"><td colspan="2">Jet de Chance</td></tr>
 <tr><td>1</td><td>Rien</td></tr>
@@ -1599,8 +1635,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </table></div>
 <div class="loot-gen" id="gen-materiaux"></div></div>
 </details>
-<details class="accordion" id="sec-VII-3">
-  <summary><span class="sec-num">VII.3</span> Consommables</summary>
+<details class="accordion" id="sec-VIII-3">
+  <summary><span class="sec-num">VIII.3</span> Consommables</summary>
   <div class="accordion-body"><div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup>
 <tr class="tbl-subhead"><td colspan="2">Jet de Chance</td></tr>
 <tr><td>1 à 7</td><td>Rien</td></tr>
@@ -1645,8 +1681,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </table></div>
 <div class="loot-gen" id="gen-consommables"></div></div>
 </details>
-<details class="accordion" id="sec-VII-4">
-  <summary><span class="sec-num">VII.4</span> Armes</summary>
+<details class="accordion" id="sec-VIII-4">
+  <summary><span class="sec-num">VIII.4</span> Armes</summary>
   <div class="accordion-body"><div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup>
 <tr class="tbl-subhead"><td colspan="2">Niveau 1 à 5</td></tr>
 <tr><td>1 à 10</td><td>Rien</td></tr>
@@ -1726,8 +1762,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </table></div>
 <div class="loot-gen" id="gen-armes"></div></div>
 </details>
-<details class="accordion" id="sec-VII-5">
-  <summary><span class="sec-num">VII.5</span> Armures</summary>
+<details class="accordion" id="sec-VIII-5">
+  <summary><span class="sec-num">VIII.5</span> Armures</summary>
   <div class="accordion-body"><div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup>
 <tr class="tbl-subhead"><td colspan="2">Niveau 1 à 5</td></tr>
 <tr><td>1 à 10</td><td>Rien</td></tr>
@@ -1819,8 +1855,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </table></div>
 <div class="loot-gen" id="gen-armures"></div></div>
 </details>
-<details class="accordion" id="sec-VII-6">
-  <summary><span class="sec-num">VII.6</span> Accessoires</summary>
+<details class="accordion" id="sec-VIII-6">
+  <summary><span class="sec-num">VIII.6</span> Accessoires</summary>
   <div class="accordion-body"><div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup>
 <tr class="tbl-subhead"><td colspan="2">Jet de Chance</td></tr>
 <tr><td>1 à 7</td><td>Rien</td></tr>
@@ -1863,8 +1899,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </table></div>
 <div class="loot-gen" id="gen-accessoires"></div></div>
 </details>
-<details class="accordion" id="sec-VII-7">
-  <summary><span class="sec-num">VII.7</span> Recettes</summary>
+<details class="accordion" id="sec-VIII-7">
+  <summary><span class="sec-num">VIII.7</span> Recettes</summary>
   <div class="accordion-body"><div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup>
 <tr class="tbl-subhead"><td colspan="2">Jet de Chance</td></tr>
 <tr><td>1 à 7</td><td>Rien</td></tr>
@@ -1975,8 +2011,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </table></div>
 <div class="loot-gen" id="gen-recettes"></div></div>
 </details>
-<details class="accordion" id="sec-VII-8">
-  <summary><span class="sec-num">VII.8</span> Manuscrits</summary>
+<details class="accordion" id="sec-VIII-8">
+  <summary><span class="sec-num">VIII.8</span> Manuscrits</summary>
   <div class="accordion-body"><div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup>
 <tr class="tbl-subhead"><td colspan="2">Jet de Chance</td></tr>
 <tr><td>1 à 7</td><td>Rien</td></tr>
@@ -2050,14 +2086,14 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </details>
 </section>
 
-<section class="chapter-panel" id="ch-VIII" data-chapter="VIII">
+<section class="chapter-panel" id="ch-IX" data-chapter="IX">
   <h2 class="chapter-title">Capacités</h2>
   <div class="chapter-intro"></div>
   
-<details class="accordion" id="sec-VIII-A">
-  <summary><span class="sec-num">VIII.A</span> Les Capacités</summary>
+<details class="accordion" id="sec-IX-A">
+  <summary><span class="sec-num">IX.A</span> Les Capacités</summary>
   <div class="accordion-body"><p>Les Capacités sont des effets particuliers dont peuvent s'équiper les joueurs pour les utiliser en jeu. Il existe trois types : Actives, Passives et Contrôlables. Selon leur type, elles nécessitent parfois de consommer du Mana, de l'Énergie (ou une autre ressource) ainsi qu'un jet de dé pour produire leur effet.</p>
-<p>Chaque joueur débute avec les 4 Capacités innées de sa Classe (<a class="ref" href="#ch-IX" data-nav="ch-IX">IX</a>), et peut en acquérir d'autres dans les arbres de compétences (<a class="ref" href="#ch-VIII" data-nav="ch-VIII">VIII</a>) à l'aide de Points de Mérite (<a class="ref" href="#sec-III-D" data-nav="sec-III-D">III.D</a>). Un joueur peut posséder autant de Capacités qu'il en obtient. Il peut acheter de nouvelles Capacités dès que son personnage se repose ; il peut aussi au même moment, se faire rembourser une Capacité (elle est supprimée de la feuille de personnage, contre autant de Points de Mérite que son coût initial moins un).</p>
+<p>Chaque joueur débute avec les 4 Capacités innées de sa Classe (<a class="ref" href="#ch-X" data-nav="ch-X">X</a>), et peut en acquérir d'autres dans les arbres de compétences (<a class="ref" href="#ch-IX" data-nav="ch-IX">IX</a>) à l'aide de Points de Mérite (<a class="ref" href="#sec-III-D" data-nav="sec-III-D">III.D</a>). Un joueur peut posséder autant de Capacités qu'il en obtient. Il peut acheter de nouvelles Capacités dès que son personnage se repose ; il peut aussi au même moment, se faire rembourser une Capacité (elle est supprimée de la feuille de personnage, contre autant de Points de Mérite que son coût initial moins un).</p>
 <h4 class="subhead">Les Passives</h4>
 <p>Effets permanents ne nécessitant aucune activation : ils s'appliquent constamment, généralement liés à une situation particulière.</p>
 <h4 class="subhead">Les Actives</h4>
@@ -2108,8 +2144,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <h4 class="subhead">Réaction de l'adversaire</h4>
 <p>Une Capacité utilisée contre un adversaire, avec une interaction directe sur lui (dégâts, contrôle, entrave...), peut donner lieu à une réaction de sa part pour l'esquiver ou la parer, exactement comme une attaque. Le jet de dé réalisé pour lancer la Capacité est alors traité comme un jet d'attaque : elle peut être bloquée ou esquivée par l'adversaire.</p></div>
 </details>
-<details class="accordion" id="sec-VIII-B">
-  <summary><span class="sec-num">VIII.B</span> Les Arbres de Compétences (Les Fables)</summary>
+<details class="accordion" id="sec-IX-B">
+  <summary><span class="sec-num">IX.B</span> Les Arbres de Compétences (Les Fables)</summary>
   <div class="accordion-body"><p>Les arbres de Capacités achetables avec les Points de Mérite (<a class="ref" href="#sec-III-D" data-nav="sec-III-D">III.D</a>) font référence à des Fables. Trois d'entre elles sont construites autour d'un principe et d'un trio de Statistiques thématiques :</p>
 <ul class="rule-list">
 <li>FABLE DU CHASSEUR DE TROLL : le face-à-face et l'action — Force, Constitution, Courage.</li>
@@ -2119,8 +2155,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <p>Une quatrième Fable, le CRÉATEUR DE CHIMÈRE, a été ajoutée par la suite comme voie transversale : plutôt que de représenter un trio de Statistiques propre, elle permet de piocher dans les Capacités d'autres Classes.</p>
 <p>Chaque Fable donne accès à une série de Cercles. Un Cercle possède une Capacité centrale qui, une fois débloquée, permet d'acheter les Capacités qui y sont attachées. Certaines Capacités évoluent en versions améliorées, achetées séparément.</p></div>
 </details>
-<details class="accordion" id="sec-VIII-C">
-  <summary><span class="sec-num">VIII.C</span> Chasseur de Troll</summary>
+<details class="accordion" id="sec-IX-C">
+  <summary><span class="sec-num">IX.C</span> Chasseur de Troll</summary>
   <div class="accordion-body"><h4 class="subhead">Cercle des Armes</h4>
 <div class="ability-card" id="ab-ch-viii-cercle-des-armes-maniement-intense-capacite-centrale-du-cercle">
   <label class="ability-head">
@@ -2204,8 +2240,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>En milieu hostile, chaque gain de Ténacité vous octroie 1 point supplémentaire.</p></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-VIII-D">
-  <summary><span class="sec-num">VIII.D</span> Dompteur de Phénix</summary>
+<details class="accordion" id="sec-IX-D">
+  <summary><span class="sec-num">IX.D</span> Dompteur de Phénix</summary>
   <div class="accordion-body"><h4 class="subhead">Cercle des Sortilèges</h4>
 <div class="ability-card" id="ab-ch-viii-cercle-des-sortileges-controle-capacite-centrale-du-cercle">
   <label class="ability-head">
@@ -2289,8 +2325,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet de Perception pour détecter quelque chose de dissimulé dans une zone.</p><ul class="palier-list"><li>Palier 1 : Rien détecté, mais gagnez 4 points d'Énergie.</li><li>Palier 2 : Un élément détecté (s'il y en a) ; chaque allié présent gagne 2 points de Ténacité.</li><li>Palier 3 : Plusieurs éléments détectés ; chaque allié présent gagne 5 points de Ténacité.</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-VIII-E">
-  <summary><span class="sec-num">VIII.E</span> Mystifieur de Vouivre</summary>
+<details class="accordion" id="sec-IX-E">
+  <summary><span class="sec-num">IX.E</span> Mystifieur de Vouivre</summary>
   <div class="accordion-body"><h4 class="subhead">Cercle de l'Énergie</h4>
 <div class="ability-card" id="ab-ch-viii-cercle-de-l-energie-entrainement-intense-capacite-centrale-du-cercle">
   <label class="ability-head">
@@ -2374,8 +2410,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet de Dextérité.</p><ul class="palier-list"><li>Palier 1 : La prochaine attaque gagne +5 aux dégâts (si elle porte).</li><li>Palier 2 : La prochaine attaque est considérée comme si l'adversaire y était sensible (si elle porte).</li><li>Palier 3 : La prochaine attaque gagne +5 aux dégâts et est considérée comme si l'adversaire y était sensible (si elle porte).</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-VIII-F">
-  <summary><span class="sec-num">VIII.F</span> Créateur de Chimère</summary>
+<details class="accordion" id="sec-IX-F">
+  <summary><span class="sec-num">IX.F</span> Créateur de Chimère</summary>
   <div class="accordion-body"><h4 class="subhead">Cercle de la Voie</h4>
 <div class="ability-card" id="ab-ch-viii-cercle-de-la-voie-nouvelle-aspiration-capacite-centrale-du-cercle">
   <label class="ability-head">
@@ -2461,13 +2497,13 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </details>
 </section>
 
-<section class="chapter-panel" id="ch-IX" data-chapter="IX">
+<section class="chapter-panel" id="ch-X" data-chapter="X">
   <h2 class="chapter-title">Classes</h2>
-  <div class="chapter-intro"><p>Les règles de base des Capacités (types, paliers de réussite, Contrôlables) sont détaillées en (<a class="ref" href="#sec-VIII-A" data-nav="sec-VIII-A">VIII.A</a>).</p>
+  <div class="chapter-intro"><p>Les règles de base des Capacités (types, paliers de réussite, Contrôlables) sont détaillées en (<a class="ref" href="#sec-IX-A" data-nav="sec-IX-A">IX.A</a>).</p>
 <p>Chaque Classe débute avec des bonus/malus de Statistiques et de Connaissances, ainsi que 4 Capacités innées (non achetées avec des Points de Mérite : 1 Passive + 3 Actives/Contrôlables). Les 18 Classes se répartissent en 9 duos thématiques, partageant souvent un Passif d'origine commun.</p></div>
   
-<details class="accordion" id="sec-IX-1">
-  <summary><span class="sec-num">IX.1</span> Le Mancien</summary>
+<details class="accordion" id="sec-X-1">
+  <summary><span class="sec-num">X.1</span> Le Mancien</summary>
   <div class="accordion-body"><p>Stats : +3 Réflexion, -3 Constitution, +3 Spiritualité, -3 Cuisine, +3 Aura, -5 Chance</p>
 <div class="ability-card" id="ab-ch-ix-le-mancien-maitrise-arcanique">
   <label class="ability-head">
@@ -2502,8 +2538,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet d'Aura.</p><ul class="palier-list"><li>Palier 1 : Vent glacial ralentissant toutes les créatures à moins de 2 m (alliés compris).</li><li>Palier 2 : Vent glacial ralentissant et déséquilibrant toutes les créatures à moins de 2 m (alliés compris).</li><li>Palier 3 : Vent glacial ralentissant et mettant à terre toutes les créatures à moins de 2 m (alliés compris).</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-IX-2">
-  <summary><span class="sec-num">IX.2</span> L'Alchimiste</summary>
+<details class="accordion" id="sec-X-2">
+  <summary><span class="sec-num">X.2</span> L'Alchimiste</summary>
   <div class="accordion-body"><p>Stats : +3 Dextérité, -3 Courage, +3 Alchimie, -3 Navigation, +1 Aura, -3 Chance</p>
 <div class="ability-card" id="ab-ch-ix-l-alchimiste-maitrise-arcanique">
   <label class="ability-head">
@@ -2538,8 +2574,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet pour récolter des ingrédients alchimiques (Botanique, Géologie ou Pêche).</p><ul class="palier-list"><li>Palier 1 : 1 ingrédient de chaque (comme un résultat de 16 à 20).</li><li>Palier 2 : 2 ingrédients de chaque (comme un résultat de 20).</li><li>Palier 3 : 3 ingrédients de chaque.</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-IX-3">
-  <summary><span class="sec-num">IX.3</span> Le Clerc</summary>
+<details class="accordion" id="sec-X-3">
+  <summary><span class="sec-num">X.3</span> Le Clerc</summary>
   <div class="accordion-body"><p>Stats : +3 Courage, -3 Endurance, +3 Soin, -3 Natation, +3 Aura, -5 Chance</p>
 <div class="ability-card" id="ab-ch-ix-le-clerc-presence-divine">
   <label class="ability-head">
@@ -2574,8 +2610,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet d'Aura en touchant une arme.</p><ul class="palier-list"><li>Palier 1 : +3 dégâts sur la prochaine attaque réussie avec cette arme.</li><li>Palier 2 : +5 dégâts sur la prochaine attaque réussie avec cette arme.</li><li>Palier 3 : +7 dégâts sur la prochaine attaque réussie avec cette arme.</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-IX-4">
-  <summary><span class="sec-num">IX.4</span> Le Paladin</summary>
+<details class="accordion" id="sec-X-4">
+  <summary><span class="sec-num">X.4</span> Le Paladin</summary>
   <div class="accordion-body"><p>Stats : +3 Constitution, -3 Agilité, +3 Équitation, -3 Roublardise, +1 Aura, -3 Chance</p>
 <div class="ability-card" id="ab-ch-ix-le-paladin-presence-divine">
   <label class="ability-head">
@@ -2610,8 +2646,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet de Constitution. Cette capacité est considérée comme une attaque.</p><ul class="palier-list"><li>Palier 1 : Chargez sur 10 m (5 cases) : 5 dégâts, cible déséquilibrée si possible.</li><li>Palier 2 : Chargez sur 10 m (5 cases) : 10 dégâts, cible mise à terre si possible.</li><li>Palier 3 : Chargez sur 10 m (5 cases) : 15 dégâts, cible inconsciente 1 tour si possible.</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-IX-5">
-  <summary><span class="sec-num">IX.5</span> Le Shaman</summary>
+<details class="accordion" id="sec-X-5">
+  <summary><span class="sec-num">X.5</span> Le Shaman</summary>
   <div class="accordion-body"><p>Stats : +3 Perception, -3 Charisme, +3 Botanique, -3 Culture, +3 Aura, -5 Chance</p>
 <div class="ability-card" id="ab-ch-ix-le-shaman-souffle-de-vie">
   <label class="ability-head">
@@ -2646,8 +2682,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet d'Aura pour invoquer un totem de pierre. Chaque dégât infligé au totem est reflété à tous les adversaires à moins de 10 m (5 cases).</p><ul class="palier-list"><li>Palier 1 : Le totem a 10 PV.</li><li>Palier 2 : Le totem a 20 PV.</li><li>Palier 3 : Le totem a 30 PV.</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-IX-6">
-  <summary><span class="sec-num">IX.6</span> Le Nayra</summary>
+<details class="accordion" id="sec-X-6">
+  <summary><span class="sec-num">X.6</span> Le Nayra</summary>
   <div class="accordion-body"><p>Stats : +3 Agilité, -3 Force, +3 Natation, -3 Art de la guerre, +1 Aura, -3 Chance</p>
 <div class="ability-card" id="ab-ch-ix-le-nayra-souffle-de-vie">
   <label class="ability-head">
@@ -2682,8 +2718,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet de Spiritualité pour méditer. Une heure de disponible ; une fois par jour.</p><ul class="palier-list"><li>Palier 1 : 10 points de Ténacité et 10 Mana.</li><li>Palier 2 : 15 points de Ténacité et 15 Mana.</li><li>Palier 3 : 20 points de Ténacité et 20 Mana.</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-IX-7">
-  <summary><span class="sec-num">IX.7</span> Le Nécromant</summary>
+<details class="accordion" id="sec-X-7">
+  <summary><span class="sec-num">X.7</span> Le Nécromant</summary>
   <div class="accordion-body"><p>Stats : +3 Endurance, -3 Perception, +3 Géologie, -3 Dressage, +3 Aura, -5 Chance</p>
 <div class="ability-card" id="ab-ch-ix-le-necromant-remords-funeste">
   <label class="ability-head">
@@ -2718,8 +2754,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Avant toute action, choisissez un bonus entre +1 et +5 à lui appliquer, puis réalisez un jet d'Aura. Ne compte pas comme une action courte.</p><ul class="palier-list"><li>Palier 1 : Bonus non appliqué ; vous perdez (bonus x10) PV.</li><li>Palier 2 : Bonus appliqué ; vous perdez (bonus x10) PV.</li><li>Palier 3 : Bonus appliqué, sans perte de PV.</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-IX-8">
-  <summary><span class="sec-num">IX.8</span> Le Cultiste</summary>
+<details class="accordion" id="sec-X-8">
+  <summary><span class="sec-num">X.8</span> Le Cultiste</summary>
   <div class="accordion-body"><p>Stats : +3 Charisme, -3 Dextérité, +3 Culture, -3 Soin, +1 Aura, -3 Chance</p>
 <div class="ability-card" id="ab-ch-ix-le-cultiste-remords-funeste">
   <label class="ability-head">
@@ -2743,7 +2779,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
     <span class="ability-name">Chroniqueur occulte</span>
     <span class="ability-meta">Actif — 10 Mana</span>
   </label>
-  <div class="ability-desc"><p>Réalisez un jet d'Aura en étudiant un Manuscrit (<a class="ref" href="#sec-VI-E" data-nav="sec-VI-E">VI.E</a>).</p><ul class="palier-list"><li>Palier 1 : Le manuscrit se consume dans vos mains.</li><li>Palier 2 : Son coût d'utilisation est réduit de 3.</li><li>Palier 3 : Ses effets à l'utilisation sont doublés.</li></ul></div>
+  <div class="ability-desc"><p>Réalisez un jet d'Aura en étudiant un Manuscrit (<a class="ref" href="#sec-VII-E" data-nav="sec-VII-E">VII.E</a>).</p><ul class="palier-list"><li>Palier 1 : Le manuscrit se consume dans vos mains.</li><li>Palier 2 : Son coût d'utilisation est réduit de 3.</li><li>Palier 3 : Ses effets à l'utilisation sont doublés.</li></ul></div>
 </div>
 <div class="ability-card" id="ab-ch-ix-le-cultiste-scarification-chaotique">
   <label class="ability-head">
@@ -2754,8 +2790,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet de Spiritualité en vous scarifiant des symboles démoniaques sur les mains.</p><ul class="palier-list"><li>Palier 1 : Perdez tous vos points de Ténacité.</li><li>Palier 2 : Aucun effet.</li><li>Palier 3 : Doublez vos points de Ténacité.</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-IX-9">
-  <summary><span class="sec-num">IX.9</span> Le Guerrier</summary>
+<details class="accordion" id="sec-X-9">
+  <summary><span class="sec-num">X.9</span> Le Guerrier</summary>
   <div class="accordion-body"><p>Stats : +3 Constitution, -3 Perception, +3 Art de la Guerre, -3 Fabrication, -3 Aura, +1 Chance</p>
 <div class="ability-card" id="ab-ch-ix-le-guerrier-maitre-martial">
   <label class="ability-head">
@@ -2790,8 +2826,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet d'Aura pour chanter en chœur avec vos alliés. L'effet de chaque palier est multiplié par le nombre de participants (action courte requise le même tour).</p><ul class="palier-list"><li>Palier 1 : Chaque participant gagne 2 Énergie et 2 Mana, +1 point de Ténacité.</li><li>Palier 2 : Chaque participant gagne 4 Énergie et 4 Mana, +2 points de Ténacité.</li><li>Palier 3 : Chaque participant gagne 6 Énergie et 6 Mana, +3 points de Ténacité.</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-IX-10">
-  <summary><span class="sec-num">IX.10</span> Le Barbare</summary>
+<details class="accordion" id="sec-X-10">
+  <summary><span class="sec-num">X.10</span> Le Barbare</summary>
   <div class="accordion-body"><p>Stats : +3 Force, -3 Dextérité, +3 Pêche, -3 Spiritualité, -5 Aura, +3 Chance</p>
 <div class="ability-card" id="ab-ch-ix-le-barbare-maitre-martial">
   <label class="ability-head">
@@ -2826,8 +2862,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet d'Endurance.</p><ul class="palier-list"><li>Palier 1 : Défaussez de la Ténacité : 1 Énergie par 2 points.</li><li>Palier 2 : Défaussez de la Ténacité : 1 Énergie par point.</li><li>Palier 3 : Défaussez de la Ténacité : 2 Énergie par point.</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-IX-11">
-  <summary><span class="sec-num">IX.11</span> L'Eldorien</summary>
+<details class="accordion" id="sec-X-11">
+  <summary><span class="sec-num">X.11</span> L'Eldorien</summary>
   <div class="accordion-body"><p>Stats : +3 Courage, -3 Réflexion, +3 Navigation, -3 Escalade, -3 Aura, +1 Chance</p>
 <div class="ability-card" id="ab-ch-ix-l-eldorien-maitre-survivaliste">
   <label class="ability-head">
@@ -2862,8 +2898,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet d'Endurance avant de vous entraîner.</p><ul class="palier-list"><li>Palier 1 : Défaussez de la Ténacité : +1 au jet d'Entraînement par 3 points.</li><li>Palier 2 : Défaussez de la Ténacité : +1 au jet d'Entraînement par 2 points.</li><li>Palier 3 : Défaussez de la Ténacité : +1 au jet d'Entraînement par 1 point.</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-IX-12">
-  <summary><span class="sec-num">IX.12</span> L'Éclaireur</summary>
+<details class="accordion" id="sec-X-12">
+  <summary><span class="sec-num">X.12</span> L'Éclaireur</summary>
   <div class="accordion-body"><p>Stats : +3 Perception, -3 Courage, +3 Cuisine, -3 Alchimie, -5 Aura, +3 Chance</p>
 <div class="ability-card" id="ab-ch-ix-l-eclaireur-maitre-survivaliste">
   <label class="ability-head">
@@ -2898,8 +2934,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet d'Agilité.</p><ul class="palier-list"><li>Palier 1 : Déplacez-vous jusqu'à 6 m (3 cases).</li><li>Palier 2 : Déplacez-vous jusqu'à 6 m (3 cases) + 3 points de Ténacité.</li><li>Palier 3 : Déplacez-vous jusqu'à 6 m (3 cases) + action courte supplémentaire ce tour.</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-IX-13">
-  <summary><span class="sec-num">IX.13</span> Le Voleur</summary>
+<details class="accordion" id="sec-X-13">
+  <summary><span class="sec-num">X.13</span> Le Voleur</summary>
   <div class="accordion-body"><p>Stats : +3 Dextérité, -3 Force, +3 Roublardise, -3 Géologie, -3 Aura, +1 Chance</p>
 <div class="ability-card" id="ab-ch-ix-le-voleur-maitre-des-ombres">
   <label class="ability-head">
@@ -2934,8 +2970,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet d'Aura.</p><ul class="palier-list"><li>Palier 1 : 1 point de Ténacité par Bibelot/objet de valeur possédé.</li><li>Palier 2 : 2 points de Ténacité par Bibelot/objet de valeur possédé.</li><li>Palier 3 : 3 points de Ténacité par Bibelot/objet de valeur possédé.</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-IX-14">
-  <summary><span class="sec-num">IX.14</span> L'Assassin</summary>
+<details class="accordion" id="sec-X-14">
+  <summary><span class="sec-num">X.14</span> L'Assassin</summary>
   <div class="accordion-body"><p>Stats : +3 Agilité, -3 Constitution, +3 Escalade, -3 Botanique, -5 Aura, +3 Chance</p>
 <div class="ability-card" id="ab-ch-ix-l-assassin-maitre-des-ombres">
   <label class="ability-head">
@@ -2970,8 +3006,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet de Roublardise pour disparaître dans un jet de poussière.</p><ul class="palier-list"><li>Palier 1 : Déplacez-vous jusqu'à 6 m (3 cases).</li><li>Palier 2 : Déplacez-vous jusqu'à 6 m (3 cases) ; un adversaire à moins de 2 m est déséquilibré.</li><li>Palier 3 : Déplacez-vous jusqu'à 6 m (3 cases) ; tous les adversaires à moins de 2 m sont déséquilibrés.</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-IX-15">
-  <summary><span class="sec-num">IX.15</span> Le Dompteur</summary>
+<details class="accordion" id="sec-X-15">
+  <summary><span class="sec-num">X.15</span> Le Dompteur</summary>
   <div class="accordion-body"><p>Stats : +3 Charisme, -3 Endurance, +3 Dressage, -3 Chasse, -3 Aura, +1 Chance</p>
 <div class="ability-card" id="ab-ch-ix-le-dompteur-maitre-specialiste-dompteur">
   <label class="ability-head">
@@ -3006,8 +3042,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet d'Aura en présence d'une créature liée, en posture méditative. L'interaction extérieure interrompt automatiquement l'effet.</p><ul class="palier-list"><li>Palier 1 : Échec : sortie immédiate, +3 points de Ténacité.</li><li>Palier 2 : Contrôle de la créature (+1 aux Statistiques, 50 PV, 2D6 dégâts, 4 m de déplacement gratuit/tour) ; conservez vos points de Ténacité.</li><li>Palier 3 : Contrôle de la créature (+2 aux Statistiques, 80 PV, 3D6 dégâts, 6 m de déplacement gratuit/tour) ; conservez vos points de Ténacité.</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-IX-16">
-  <summary><span class="sec-num">IX.16</span> L'Abroniste</summary>
+<details class="accordion" id="sec-X-16">
+  <summary><span class="sec-num">X.16</span> L'Abroniste</summary>
   <div class="accordion-body"><p>Scientifique suivant l'exemple du grand inventeur Kanezer Abronos, reconnu par ses pairs comme l'initiateur de la recherche des mécanismes du monde dans le but de les exploiter. La création de nouvelles formes d'équipements est sa motivation principale. Les Abronistes sont particulièrement communs sur la Tryade, terre natale de Kanezer, ainsi qu'à Bônacard.</p>
 <p>Stats : +3 Réflexion, -3 Agilité, +3 Fabrication, -3 Équitation, -5 Aura, +3 Chance</p>
 <div class="ability-card" id="ab-ch-ix-l-abroniste-maitre-specialiste-abroniste">
@@ -3044,8 +3080,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </div>
 <p>Ce duo partage des valeurs miroirs d'Aura et de Chance (+2/-4 et -4/+2), reflétant une nature à la fois biologique et magique.</p></div>
 </details>
-<details class="accordion" id="sec-IX-17">
-  <summary><span class="sec-num">IX.17</span> Le Vampire</summary>
+<details class="accordion" id="sec-X-17">
+  <summary><span class="sec-num">X.17</span> Le Vampire</summary>
   <div class="accordion-body"><p>Stats : +3 Endurance, -3 Charisme, +3 Cartographie, -3 Pêche, +2 Aura, -4 Chance</p>
 <div class="ability-card" id="ab-ch-ix-le-vampire-maitre-de-soi">
   <label class="ability-head">
@@ -3061,7 +3097,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
     <span class="ability-name">Rage vampirique</span>
     <span class="ability-meta">Contrôlable — 10 Mana</span>
   </label>
-  <div class="ability-desc"><p>Réalisez un jet d'Aura pour vous transformer en bête vampirique et ignorer la restriction de bonus liée aux PV (<a class="ref" href="#sec-II-C" data-nav="sec-II-C">II.C</a>). Sortie automatique (et -40 PV) si touché par un plein soleil — une condition de sortie forcée qui s'ajoute aux règles générales des Contrôlables (<a class="ref" href="#sec-VIII-A" data-nav="sec-VIII-A">VIII.A</a>).</p><ul class="palier-list"><li>Palier 1 : Action courte pour perdre des PV au choix : 1 point de Ténacité par 3 PV perdus.</li><li>Palier 2 : Action courte pour perdre des PV au choix : 1 point de Ténacité par 2 PV perdus.</li><li>Palier 3 : Action courte pour perdre des PV au choix : 1 point de Ténacité par 1 PV perdu.</li></ul></div>
+  <div class="ability-desc"><p>Réalisez un jet d'Aura pour vous transformer en bête vampirique et ignorer la restriction de bonus liée aux PV (<a class="ref" href="#sec-II-C" data-nav="sec-II-C">II.C</a>). Sortie automatique (et -40 PV) si touché par un plein soleil — une condition de sortie forcée qui s'ajoute aux règles générales des Contrôlables (<a class="ref" href="#sec-IX-A" data-nav="sec-IX-A">IX.A</a>).</p><ul class="palier-list"><li>Palier 1 : Action courte pour perdre des PV au choix : 1 point de Ténacité par 3 PV perdus.</li><li>Palier 2 : Action courte pour perdre des PV au choix : 1 point de Ténacité par 2 PV perdus.</li><li>Palier 3 : Action courte pour perdre des PV au choix : 1 point de Ténacité par 1 PV perdu.</li></ul></div>
 </div>
 <div class="ability-card" id="ab-ch-ix-le-vampire-ailes-de-la-nuit">
   <label class="ability-head">
@@ -3080,8 +3116,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   <div class="ability-desc"><p>Réalisez un jet de Charisme en ciblant une créature pour boire son sang frais et regagner autant de PV que de points de Ténacité possédés. Cette capacité est considérée comme une attaque.</p><ul class="palier-list"><li>Palier 1 : Échoue si la cible n'est pas morte.</li><li>Palier 2 : Échoue si la cible n'est pas affaiblie.</li><li>Palier 3 : Réussit quel que soit l'état de la cible.</li></ul></div>
 </div></div>
 </details>
-<details class="accordion" id="sec-IX-18">
-  <summary><span class="sec-num">IX.18</span> Le Lycanthrope</summary>
+<details class="accordion" id="sec-X-18">
+  <summary><span class="sec-num">X.18</span> Le Lycanthrope</summary>
   <div class="accordion-body"><p>Stats : +3 Force, -3 Réflexion, +3 Chasse, -3 Cartographie, -4 Aura, +2 Chance</p>
 <div class="ability-card" id="ab-ch-ix-le-lycanthrope-maitre-de-soi">
   <label class="ability-head">
@@ -3118,7 +3154,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </details>
 </section>
 
-<section class="chapter-panel" id="ch-X" data-chapter="X">
+<section class="chapter-panel" id="ch-XI" data-chapter="XI">
   <h2 class="chapter-title">Apprentissages</h2>
   <div class="chapter-intro"><p>Les règles qui suivent sont optionnelles : à utiliser, adapter ou prendre comme modèle pour créer vos propres systèmes.</p>
 <p>Un Apprentissage représente un savoir-faire acquis en cours d'aventure, généralement débloqué via un manuel dédié (obtenu par achat ou petite quête), puis développé par Entraînement (<a class="ref" href="#sec-IV-A" data-nav="sec-IV-A">IV.A</a>) jusqu'à un maximum de 50 points. Il apporte typiquement au joueur trois choses : de nouvelles Capacités ou Recettes, de nouveaux matériaux à récolter, et des contacts PNJ spécifiques (quêtes, échanges commerciaux).</p>
@@ -3133,8 +3169,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 </table></div>
 <p>Voici les 5 systèmes d'Apprentissage actuellement définis dans Eldritch.</p></div>
   
-<details class="accordion" id="sec-X-A">
-  <summary><span class="sec-num">X.A</span> Apprentissage d'Embuscade</summary>
+<details class="accordion" id="sec-XI-A">
+  <summary><span class="sec-num">XI.A</span> Apprentissage d'Embuscade</summary>
   <div class="accordion-body"><p>Le trappeur a accès à de nouvelles Recettes et matériaux d'artisanat pour fabriquer des pièges (Manuel d'Embuscade).</p>
 <ul class="rule-list">
 <li>Dès l'Apprentissage débuté : compétence passive "Attention du Trappeur" (voir plus bas).</li>
@@ -3173,10 +3209,10 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <li>Empoisonnée (2 Champignon Mort-Hekios, 2 Fibres, 2 Bois, 2 Cuirs) : gaz sur 3 m, 30 sec (2 tours, jusqu'à 5 min en intérieur), 1D4/tour, -2 esquive/parade pour le reste du combat.</li>
 <li>Foudroyante (2 Anguille Foudroyante, 2 Fibres, 2 Bois, 2 Cuirs) : immobilise (taille humaine ou moins), 1D4 dégâts, rayon 1 m.</li>
 </ul>
-<p>Fabriquer un de ces pièges nécessite d'en connaître la Recette (achetée, trouvée ou reçue) : sans elle, il ne peut être fabriqué. Si une Recette de fabrication aléatoire doit être tirée via la Table des trouvailles (<a class="ref" href="#sec-VII-7" data-nav="sec-VII-7">VII.7</a>), tenez compte de ces 16 nouvelles entrées (4 pièges x 4 variantes).</p></div>
+<p>Fabriquer un de ces pièges nécessite d'en connaître la Recette (achetée, trouvée ou reçue) : sans elle, il ne peut être fabriqué. Si une Recette de fabrication aléatoire doit être tirée via la Table des trouvailles (<a class="ref" href="#sec-VIII-7" data-nav="sec-VIII-7">VIII.7</a>), tenez compte de ces 16 nouvelles entrées (4 pièges x 4 variantes).</p></div>
 </details>
-<details class="accordion" id="sec-X-B">
-  <summary><span class="sec-num">X.B</span> Apprentissage de Menuiserie</summary>
+<details class="accordion" id="sec-XI-B">
+  <summary><span class="sec-num">XI.B</span> Apprentissage de Menuiserie</summary>
   <div class="accordion-body"><p>Le menuisier a accès à de nouveaux matériaux et des quêtes exclusives (Manuel de Menuiserie).</p>
 <ul class="rule-list">
 <li>Dès l'Apprentissage débuté : compétence passive "Gravé dans la sève".</li>
@@ -3222,8 +3258,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <p>Des commandes exclusives en 3 étapes : (1) récolter ou acheter, auprès d'un fournisseur itinérant réservé au joueur, un type de Bois précis ; (2) le transformer en l'objet commandé (les règles de Recette ne s'appliquent pas — la quantité de Bois nécessaire est indiquée directement) ; (3) livrer à une adresse donnée, contre une somme d'or et une Trouvaille aléatoire.</p>
 <p>Prix : Bois à 6 Pièces l'achat, 3 Pièces la revente. Récompense de quête : (nombre de Bois utilisé) x 10.</p></div>
 </details>
-<details class="accordion" id="sec-X-C">
-  <summary><span class="sec-num">X.C</span> Apprentissage d'Adoration</summary>
+<details class="accordion" id="sec-XI-C">
+  <summary><span class="sec-num">XI.C</span> Apprentissage d'Adoration</summary>
   <div class="accordion-body"><p>L'Adorateur scelle des pactes démoniaques pour obtenir des Glyphes Maudits, puissants mais risqués (Manuel d'Adoration).</p>
 <p>Dès l'Apprentissage débuté : débloque les Rites Maudits. Le malus s'applique au jet de Sérénité réalisé à l'utilisation d'un Glyphe Maudit.</p>
 <h4 class="subhead">Les Rites Maudits</h4>
@@ -3250,8 +3286,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <tr class="tbl-subhead"><td colspan="2">bonus/malus) tombant sur ce nombre.</td></tr>
 </table></div></div>
 </details>
-<details class="accordion" id="sec-X-D">
-  <summary><span class="sec-num">X.D</span> Apprentissage de Dévotion</summary>
+<details class="accordion" id="sec-XI-D">
+  <summary><span class="sec-num">XI.D</span> Apprentissage de Dévotion</summary>
   <div class="accordion-body"><p>Le Dévot offre des cérémonies aux Dieux pour obtenir des Glyphes Divins (Manuel de Dévotion).</p>
 <p>Dès l'Apprentissage débuté : débloque les Cérémonies Divines. Le malus s'applique au jet de Sérénité réalisé à l'utilisation d'un Glyphe Divin.</p>
 <h4 class="subhead">Les Cérémonies Divines</h4>
@@ -3274,8 +3310,8 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 <tr class="tbl-subhead"><td colspan="2">de Sérénité.</td></tr>
 </table></div></div>
 </details>
-<details class="accordion" id="sec-X-E">
-  <summary><span class="sec-num">X.E</span> Apprentissage d'Artisanat</summary>
+<details class="accordion" id="sec-XI-E">
+  <summary><span class="sec-num">XI.E</span> Apprentissage d'Artisanat</summary>
   <div class="accordion-body"><p>L'Artisan fabrique plus facilement, et peut améliorer ses créations de manière unique (Manuel d'Artisanat).</p>
 <ul class="rule-list">
 <li>Dès l'Apprentissage débuté : capacité passive "Artisan de métier".</li>
@@ -3455,7 +3491,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 
 <script>
 (function(){
-  var SEARCH_INDEX = [{"id": "ch-I", "label": "I. CRÉATION", "kind": "chap"}, {"id": "sec-I-A", "label": "I.A Premiers pas", "kind": "sub"}, {"id": "sec-I-B", "label": "I.B Statistiques, Aptitudes et Connaissances", "kind": "sub"}, {"id": "sec-I-C", "label": "I.C Vos ressources", "kind": "sub"}, {"id": "sec-I-D", "label": "I.D Vos biens et possessions", "kind": "sub"}, {"id": "sec-I-E", "label": "I.E Capacités (aperçu)", "kind": "sub"}, {"id": "sec-I-F", "label": "I.F Formations acquises", "kind": "sub"}, {"id": "sec-I-G", "label": "I.G Informations diverses", "kind": "sub"}, {"id": "ch-II", "label": "II. JETS DE DÉ", "kind": "chap"}, {"id": "sec-II-A", "label": "II.A Le jet de D20", "kind": "sub"}, {"id": "sec-II-B", "label": "II.B Critiques et Diminution de Critique", "kind": "sub"}, {"id": "sec-II-C", "label": "II.C Limitation des bonus par Points de Vie", "kind": "sub"}, {"id": "sec-II-D", "label": "II.D Jet Héroïque", "kind": "sub"}, {"id": "sec-II-E", "label": "II.E La Ténacité", "kind": "sub"}, {"id": "sec-II-F", "label": "II.F Bonus d'Opportunité", "kind": "sub"}, {"id": "sec-II-G", "label": "II.G Le bonus Omni", "kind": "sub"}, {"id": "sec-II-H", "label": "II.H Jets particuliers", "kind": "sub"}, {"id": "ch-III", "label": "III. PROGRESSION", "kind": "chap"}, {"id": "sec-III-A", "label": "III.A Gains d'expérience", "kind": "sub"}, {"id": "sec-III-B", "label": "III.B Montée de niveau", "kind": "sub"}, {"id": "sec-III-C", "label": "III.C Points de Progrès", "kind": "sub"}, {"id": "sec-III-D", "label": "III.D Points de Mérite", "kind": "sub"}, {"id": "sec-III-E", "label": "III.E Niveau 20", "kind": "sub"}, {"id": "sec-III-F", "label": "III.F Quêtes accomplies", "kind": "sub"}, {"id": "ch-IV", "label": "IV. TEMPS LIBRE", "kind": "chap"}, {"id": "sec-IV-A", "label": "IV.A S'Entraîner", "kind": "sub"}, {"id": "sec-IV-B", "label": "IV.B Récolter des matériaux", "kind": "sub"}, {"id": "sec-IV-C", "label": "IV.C Faire de l'artisanat", "kind": "sub"}, {"id": "sec-IV-D", "label": "IV.D Se reposer", "kind": "sub"}, {"id": "sec-IV-E", "label": "IV.E Manger", "kind": "sub"}, {"id": "sec-IV-F", "label": "IV.F Voyages", "kind": "sub"}, {"id": "sec-IV-G", "label": "IV.G Sujet de conversation", "kind": "sub"}, {"id": "ch-V", "label": "V. COMBAT", "kind": "chap"}, {"id": "sec-V-A", "label": "V.A Les Points de Vie en combat", "kind": "sub"}, {"id": "sec-V-B", "label": "V.B Ordre de jeu", "kind": "sub"}, {"id": "sec-V-C", "label": "V.C Préparer un adversaire", "kind": "sub"}, {"id": "sec-V-D", "label": "V.D Les tours de jeu", "kind": "sub"}, {"id": "sec-V-E", "label": "V.E Les attaques", "kind": "sub"}, {"id": "sec-V-F", "label": "V.F Les effets de statut", "kind": "sub"}, {"id": "ch-VI", "label": "VI. ÉQUIPEMENT", "kind": "chap"}, {"id": "sec-VI-A", "label": "VI.A Armes et Maniement", "kind": "sub"}, {"id": "sec-VI-B", "label": "VI.B Armures et vêtements", "kind": "sub"}, {"id": "sec-VI-C", "label": "VI.C Sacoche et emplacements rapides", "kind": "sub"}, {"id": "sec-VI-D", "label": "VI.D Liste d'objets", "kind": "sub"}, {"id": "sec-VI-E", "label": "VI.E Les Manuscrits", "kind": "sub"}, {"id": "ch-VII", "label": "VII. BUTIN", "kind": "chap"}, {"id": "sec-VII-0", "label": "VII.0 Type de butin", "kind": "sub"}, {"id": "sec-VII-1", "label": "VII.1 Pièces", "kind": "sub"}, {"id": "sec-VII-2", "label": "VII.2 Matériaux", "kind": "sub"}, {"id": "sec-VII-3", "label": "VII.3 Consommables", "kind": "sub"}, {"id": "sec-VII-4", "label": "VII.4 Armes", "kind": "sub"}, {"id": "sec-VII-5", "label": "VII.5 Armures", "kind": "sub"}, {"id": "sec-VII-6", "label": "VII.6 Accessoires", "kind": "sub"}, {"id": "sec-VII-7", "label": "VII.7 Recettes", "kind": "sub"}, {"id": "sec-VII-8", "label": "VII.8 Manuscrits", "kind": "sub"}, {"id": "ch-VIII", "label": "VIII. CAPACITÉS", "kind": "chap"}, {"id": "sec-VIII-A", "label": "VIII.A Les Capacités", "kind": "sub"}, {"id": "sec-VIII-B", "label": "VIII.B Les Arbres de Compétences (Les Fables)", "kind": "sub"}, {"id": "sec-VIII-C", "label": "VIII.C Chasseur de Troll", "kind": "sub"}, {"id": "sec-VIII-D", "label": "VIII.D Dompteur de Phénix", "kind": "sub"}, {"id": "sec-VIII-E", "label": "VIII.E Mystifieur de Vouivre", "kind": "sub"}, {"id": "sec-VIII-F", "label": "VIII.F Créateur de Chimère", "kind": "sub"}, {"id": "ch-IX", "label": "IX. CLASSES", "kind": "chap"}, {"id": "sec-IX-1", "label": "IX.1 Le Mancien", "kind": "sub"}, {"id": "sec-IX-2", "label": "IX.2 L'Alchimiste", "kind": "sub"}, {"id": "sec-IX-3", "label": "IX.3 Le Clerc", "kind": "sub"}, {"id": "sec-IX-4", "label": "IX.4 Le Paladin", "kind": "sub"}, {"id": "sec-IX-5", "label": "IX.5 Le Shaman", "kind": "sub"}, {"id": "sec-IX-6", "label": "IX.6 Le Nayra", "kind": "sub"}, {"id": "sec-IX-7", "label": "IX.7 Le Nécromant", "kind": "sub"}, {"id": "sec-IX-8", "label": "IX.8 Le Cultiste", "kind": "sub"}, {"id": "sec-IX-9", "label": "IX.9 Le Guerrier", "kind": "sub"}, {"id": "sec-IX-10", "label": "IX.10 Le Barbare", "kind": "sub"}, {"id": "sec-IX-11", "label": "IX.11 L'Eldorien", "kind": "sub"}, {"id": "sec-IX-12", "label": "IX.12 L'Éclaireur", "kind": "sub"}, {"id": "sec-IX-13", "label": "IX.13 Le Voleur", "kind": "sub"}, {"id": "sec-IX-14", "label": "IX.14 L'Assassin", "kind": "sub"}, {"id": "sec-IX-15", "label": "IX.15 Le Dompteur", "kind": "sub"}, {"id": "sec-IX-16", "label": "IX.16 L'Abroniste", "kind": "sub"}, {"id": "sec-IX-17", "label": "IX.17 Le Vampire", "kind": "sub"}, {"id": "sec-IX-18", "label": "IX.18 Le Lycanthrope", "kind": "sub"}, {"id": "ch-X", "label": "X. APPRENTISSAGES", "kind": "chap"}, {"id": "sec-X-A", "label": "X.A Apprentissage d'Embuscade", "kind": "sub"}, {"id": "sec-X-B", "label": "X.B Apprentissage de Menuiserie", "kind": "sub"}, {"id": "sec-X-C", "label": "X.C Apprentissage d'Adoration", "kind": "sub"}, {"id": "sec-X-D", "label": "X.D Apprentissage de Dévotion", "kind": "sub"}, {"id": "sec-X-E", "label": "X.E Apprentissage d'Artisanat", "kind": "sub"}];
+  var SEARCH_INDEX = [{"id": "ch-I", "label": "I. CRÉATION", "kind": "chap"}, {"id": "sec-I-A", "label": "I.A Premiers pas", "kind": "sub"}, {"id": "sec-I-B", "label": "I.B Statistiques, Aptitudes et Connaissances", "kind": "sub"}, {"id": "sec-I-C", "label": "I.C Vos ressources", "kind": "sub"}, {"id": "sec-I-D", "label": "I.D Vos biens et possessions", "kind": "sub"}, {"id": "sec-I-E", "label": "I.E Capacités (aperçu)", "kind": "sub"}, {"id": "sec-I-F", "label": "I.F Formations acquises", "kind": "sub"}, {"id": "sec-I-G", "label": "I.G Informations diverses", "kind": "sub"}, {"id": "ch-II", "label": "II. JETS DE DÉ", "kind": "chap"}, {"id": "sec-II-A", "label": "II.A Le jet de D20", "kind": "sub"}, {"id": "sec-II-B", "label": "II.B Critiques et Diminution de Critique", "kind": "sub"}, {"id": "sec-II-C", "label": "II.C Limitation des bonus par Points de Vie", "kind": "sub"}, {"id": "sec-II-D", "label": "II.D Jet Héroïque", "kind": "sub"}, {"id": "sec-II-E", "label": "II.E La Ténacité", "kind": "sub"}, {"id": "sec-II-F", "label": "II.F Bonus d'Opportunité", "kind": "sub"}, {"id": "sec-II-G", "label": "II.G Le bonus Omni", "kind": "sub"}, {"id": "sec-II-H", "label": "II.H Jets particuliers", "kind": "sub"}, {"id": "ch-III", "label": "III. PROGRESSION", "kind": "chap"}, {"id": "sec-III-A", "label": "III.A Gains d'expérience", "kind": "sub"}, {"id": "sec-III-B", "label": "III.B Montée de niveau", "kind": "sub"}, {"id": "sec-III-C", "label": "III.C Points de Progrès", "kind": "sub"}, {"id": "sec-III-D", "label": "III.D Points de Mérite", "kind": "sub"}, {"id": "sec-III-E", "label": "III.E Niveau 20", "kind": "sub"}, {"id": "sec-III-F", "label": "III.F Quêtes accomplies", "kind": "sub"}, {"id": "ch-IV", "label": "IV. TEMPS LIBRE", "kind": "chap"}, {"id": "sec-IV-A", "label": "IV.A S'Entraîner", "kind": "sub"}, {"id": "sec-IV-B", "label": "IV.B Récolter des matériaux", "kind": "sub"}, {"id": "sec-IV-C", "label": "IV.C Faire de l'artisanat", "kind": "sub"}, {"id": "sec-IV-D", "label": "IV.D Se reposer", "kind": "sub"}, {"id": "sec-IV-E", "label": "IV.E Manger", "kind": "sub"}, {"id": "ch-V", "label": "V. ACTION", "kind": "chap"}, {"id": "sec-V-A", "label": "V.A Voyages", "kind": "sub"}, {"id": "sec-V-B", "label": "V.B Sujet de conversation", "kind": "sub"}, {"id": "sec-V-C", "label": "V.C Péripéties", "kind": "sub"}, {"id": "ch-VI", "label": "VI. COMBAT", "kind": "chap"}, {"id": "sec-VI-A", "label": "VI.A Les Points de Vie en combat", "kind": "sub"}, {"id": "sec-VI-B", "label": "VI.B Ordre de jeu", "kind": "sub"}, {"id": "sec-VI-C", "label": "VI.C Préparer un adversaire", "kind": "sub"}, {"id": "sec-VI-D", "label": "VI.D Les tours de jeu", "kind": "sub"}, {"id": "sec-VI-E", "label": "VI.E Les attaques", "kind": "sub"}, {"id": "sec-VI-F", "label": "VI.F Les effets de statut", "kind": "sub"}, {"id": "ch-VII", "label": "VII. ÉQUIPEMENT", "kind": "chap"}, {"id": "sec-VII-A", "label": "VII.A Armes et Maniement", "kind": "sub"}, {"id": "sec-VII-B", "label": "VII.B Armures et vêtements", "kind": "sub"}, {"id": "sec-VII-C", "label": "VII.C Sacoche et emplacements rapides", "kind": "sub"}, {"id": "sec-VII-D", "label": "VII.D Liste d'objets", "kind": "sub"}, {"id": "sec-VII-E", "label": "VII.E Les Manuscrits", "kind": "sub"}, {"id": "ch-VIII", "label": "VIII. BUTIN", "kind": "chap"}, {"id": "sec-VIII-0", "label": "VIII.0 Type de butin", "kind": "sub"}, {"id": "sec-VIII-1", "label": "VIII.1 Pièces", "kind": "sub"}, {"id": "sec-VIII-2", "label": "VIII.2 Matériaux", "kind": "sub"}, {"id": "sec-VIII-3", "label": "VIII.3 Consommables", "kind": "sub"}, {"id": "sec-VIII-4", "label": "VIII.4 Armes", "kind": "sub"}, {"id": "sec-VIII-5", "label": "VIII.5 Armures", "kind": "sub"}, {"id": "sec-VIII-6", "label": "VIII.6 Accessoires", "kind": "sub"}, {"id": "sec-VIII-7", "label": "VIII.7 Recettes", "kind": "sub"}, {"id": "sec-VIII-8", "label": "VIII.8 Manuscrits", "kind": "sub"}, {"id": "ch-IX", "label": "IX. CAPACITÉS", "kind": "chap"}, {"id": "sec-IX-A", "label": "IX.A Les Capacités", "kind": "sub"}, {"id": "sec-IX-B", "label": "IX.B Les Arbres de Compétences (Les Fables)", "kind": "sub"}, {"id": "sec-IX-C", "label": "IX.C Chasseur de Troll", "kind": "sub"}, {"id": "sec-IX-D", "label": "IX.D Dompteur de Phénix", "kind": "sub"}, {"id": "sec-IX-E", "label": "IX.E Mystifieur de Vouivre", "kind": "sub"}, {"id": "sec-IX-F", "label": "IX.F Créateur de Chimère", "kind": "sub"}, {"id": "ch-X", "label": "X. CLASSES", "kind": "chap"}, {"id": "sec-X-1", "label": "X.1 Le Mancien", "kind": "sub"}, {"id": "sec-X-2", "label": "X.2 L'Alchimiste", "kind": "sub"}, {"id": "sec-X-3", "label": "X.3 Le Clerc", "kind": "sub"}, {"id": "sec-X-4", "label": "X.4 Le Paladin", "kind": "sub"}, {"id": "sec-X-5", "label": "X.5 Le Shaman", "kind": "sub"}, {"id": "sec-X-6", "label": "X.6 Le Nayra", "kind": "sub"}, {"id": "sec-X-7", "label": "X.7 Le Nécromant", "kind": "sub"}, {"id": "sec-X-8", "label": "X.8 Le Cultiste", "kind": "sub"}, {"id": "sec-X-9", "label": "X.9 Le Guerrier", "kind": "sub"}, {"id": "sec-X-10", "label": "X.10 Le Barbare", "kind": "sub"}, {"id": "sec-X-11", "label": "X.11 L'Eldorien", "kind": "sub"}, {"id": "sec-X-12", "label": "X.12 L'Éclaireur", "kind": "sub"}, {"id": "sec-X-13", "label": "X.13 Le Voleur", "kind": "sub"}, {"id": "sec-X-14", "label": "X.14 L'Assassin", "kind": "sub"}, {"id": "sec-X-15", "label": "X.15 Le Dompteur", "kind": "sub"}, {"id": "sec-X-16", "label": "X.16 L'Abroniste", "kind": "sub"}, {"id": "sec-X-17", "label": "X.17 Le Vampire", "kind": "sub"}, {"id": "sec-X-18", "label": "X.18 Le Lycanthrope", "kind": "sub"}, {"id": "ch-XI", "label": "XI. APPRENTISSAGES", "kind": "chap"}, {"id": "sec-XI-A", "label": "XI.A Apprentissage d'Embuscade", "kind": "sub"}, {"id": "sec-XI-B", "label": "XI.B Apprentissage de Menuiserie", "kind": "sub"}, {"id": "sec-XI-C", "label": "XI.C Apprentissage d'Adoration", "kind": "sub"}, {"id": "sec-XI-D", "label": "XI.D Apprentissage de Dévotion", "kind": "sub"}, {"id": "sec-XI-E", "label": "XI.E Apprentissage d'Artisanat", "kind": "sub"}];
   // Les Capacités cochées sont celles du personnage actif.
   function getFavs(){ var c = window.eldritchChars.active(); return c ? c.favs : []; }
   function setFavs(arr){
@@ -3761,7 +3797,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
     var arr = knownFavs();
     var content = document.getElementById("favContent");
     if(arr.length === 0){
-      content.innerHTML = '<p class="fav-empty">Aucune Capacité cochée pour l\'instant. Parcours les Classes (IX) ou les Arbres de compétences (VIII) et coche celles qui t\'intéressent.</p>';
+      content.innerHTML = '<p class="fav-empty">Aucune Capacité cochée pour l\'instant. Parcours les Classes (X) ou les Arbres de compétences (IX) et coche celles qui t\'intéressent.</p>';
       return;
     }
     var groups = {};
@@ -4162,7 +4198,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
       '<div class="loot-gen-title">🎲 Générateur — '+title+'</div>' + blocksHtml;
   }
 
-  // ---------- V.B — Récolte de matériaux ----------
+  // ---------- IV.B — Récolte de matériaux ----------
   (function(){
     var el = document.getElementById("gen-recolte");
     if (!el) return;
@@ -4194,7 +4230,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
     });
   })();
 
-  // ---------- V.F — Voyages ----------
+  // ---------- V.A — Voyages ----------
   (function(){
     var el = document.getElementById("gen-voyage");
     if (!el) return;
@@ -4228,7 +4264,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
     });
   })();
 
-  // ---------- VII.1 — Pièces ----------
+  // ---------- VIII.1 — Pièces ----------
   (function(){
     var el = document.getElementById("gen-pieces");
     if (!el) return;
@@ -4269,7 +4305,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
   makeQtyGen("gen-recettes","Recettes",QTY_STD_JET,QTY_STD_NIV,RECETTE_LIST,"Recette");
   makeQtyGen("gen-manuscrits","Manuscrits",QTY_STD_JET,QTY_STD_NIV,MANUSCRIT_LIST,"Manuscrit");
 
-  // ---------- VII.4 — Armes ----------
+  // ---------- VIII.4 — Armes ----------
   (function(){
     var el = document.getElementById("gen-armes");
     if (!el) return;
@@ -4291,7 +4327,7 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
     });
   })();
 
-  // ---------- VII.5 — Armures ----------
+  // ---------- VIII.5 — Armures ----------
   (function(){
     var el = document.getElementById("gen-armures");
     if (!el) return;
