@@ -1289,6 +1289,11 @@ table.tbl-jets td:nth-child(3){color:inherit; font-weight:inherit;}
 <div class="term-block"><span class="term-label">CONCLURE</span> <span class="term-body">Il applique l'effet du jet et franchit l'obstacle.</span></div>
 <div class="term-block"><span class="term-label">RETENTER</span> <span class="term-body">Il ignore l'effet du jet et réalise le suivant, plus risqué.</span></div>
 <p>Un Échec Critique ou le 3e jet conclut toujours la péripétie.</p>
+<p>Une péripétie compte comme un seul jet, même si plusieurs dés sont lancés :</p>
+<ul class="rule-list">
+<li>Un bonus temporaire (Matériel d'aventure, par exemple) s'applique à tous les jets de la péripétie.</li>
+<li>Seul le dernier jet compte. Les précédents sont annulés, comme s'ils n'avaient jamais eu lieu : un échec annulé ne rapporte donc pas de Ténacité.</li>
+</ul>
 <div class="tbl-wrap"><table class="rule-table tbl-jets">
 <tr class="tbl-headrow"><th>Résultat</th><th>1er jet</th><th>2e jet</th><th>3e jet</th></tr>
 <tr><td>1</td><td>-30 PV</td><td>-60 PV</td><td>-90 PV</td></tr>
@@ -1629,7 +1634,7 @@ table.tbl-jets td:nth-child(3){color:inherit; font-weight:inherit;}
   
 <details class="accordion" id="sec-VIII-0">
   <summary><span class="sec-num">VIII.0</span> Type de butin</summary>
-  <div class="accordion-body"><p>Le joueur choisi d'abord 4 des 8 Types de butin suivants, puis le MJ tire un résultat aléatoire parmi eux pour déterminer lequel s'applique (ou le MJ choisit directement selon la situation). Ensuite, le joueur réalise son jet de Chance.</p>
+  <div class="accordion-body"><p>Le joueur choisit d'abord 4 des 8 Types de butin suivants, puis le MJ tire un résultat aléatoire parmi eux pour déterminer lequel s'applique (ou le MJ choisit directement selon la situation). Ensuite, le joueur réalise son jet de Chance.</p>
 <div class="tbl-wrap"><table class="rule-table"><colgroup><col class="col-label"><col></colgroup>
 <tr><td>1</td><td>Pièces</td></tr>
 <tr><td>2</td><td>Matériaux</td></tr>
@@ -1639,7 +1644,8 @@ table.tbl-jets td:nth-child(3){color:inherit; font-weight:inherit;}
 <tr><td>6</td><td>Accessoires</td></tr>
 <tr><td>7</td><td>Recettes</td></tr>
 <tr><td>8</td><td>Manuscrits</td></tr>
-</table></div></div>
+</table></div>
+<div class="loot-gen" id="gen-butin"></div></div>
 </details>
 <details class="accordion" id="sec-VIII-1">
   <summary><span class="sec-num">VIII.1</span> Pièces</summary>
@@ -4215,9 +4221,8 @@ table.tbl-jets td:nth-child(3){color:inherit; font-weight:inherit;}
       "Entrée de grotte","Ruines inconnues"]
   };
   var PREVISION_BANDS = [[1,7,0],[8,13,1],[14,19,2],[20,20,3]];
-  var ITINERAIRE_MAP = {1:"1 événement cartographié",2:"1 événement inexploré",
-    3:"2 événements cartographiés",4:"1 événement cartographié et 1 événement inexploré",
-    5:"3 événements cartographiés",6:"2 événements cartographiés et 1 événement inexploré"};
+  // [événements cartographiés, événements inexplorés], dans l'ordre du tableau de V.A
+  var ITINERAIRES = [[1,0],[0,1],[2,0],[1,1],[3,0],[2,1]];
 
   var QTY_STD_JET = [[1,7,0],[8,13,1],[14,19,2],[20,20,3]];
   var QTY_STD_NIV = [[1,10,0],[11,20,1]];
@@ -4243,6 +4248,10 @@ table.tbl-jets td:nth-child(3){color:inherit; font-weight:inherit;}
     }
     return brackets[brackets.length-1];
   }
+
+  var CONNAISSANCES = ["Natation","Soin","Pêche","Escalade","Spiritualité","Chasse","Cartographie",
+      "Alchimie","Art de la guerre","Navigation","Cuisine","Roublardise","Équitation","Fabrication",
+      "Culture","Dressage","Géologie","Botanique"];
 
   // ---------- Generic field builders ----------
   function numField(id,label,min,max,val){
@@ -4295,9 +4304,6 @@ table.tbl-jets td:nth-child(3){color:inherit; font-weight:inherit;}
   (function(){
     var el = document.getElementById("gen-travaux");
     if (!el) return;
-    var CONNAISSANCES = ["Natation","Soin","Pêche","Escalade","Spiritualité","Chasse","Cartographie",
-      "Alchimie","Art de la guerre","Navigation","Cuisine","Roublardise","Équitation","Fabrication",
-      "Culture","Dressage","Géologie","Botanique"];
     var TRAVAUX_BANDS = [[1,1,[]],[2,7,["modeste"]],[8,13,["modeste","qualifié"]],
       [14,19,["modeste","qualifié","spécialisé"]],[20,20,["qualifié","spécialisé","spécialisé"]]];
     buildBox(el, "Petits travaux",
@@ -4326,27 +4332,49 @@ table.tbl-jets td:nth-child(3){color:inherit; font-weight:inherit;}
         '<button id="voy-carto-go">Générer</button>' +
       '</div><div class="loot-gen-result" id="voy-carto-out"></div></div>' +
       '<div class="loot-gen-block"><div class="loot-gen-row">' +
-        numField("voy-itin","Jet (1D6, composition d\'itinéraire)",1,6,1) +
-        '<button id="voy-itin-go">Générer</button>' +
+        selectField("voy-itin-milieu","Milieu",Object.keys(MILIEU_LISTS).filter(function(m){ return m !== "Inexploré"; })) +
+        '<button id="voy-itin-go">Tirer un itinéraire</button>' +
       '</div><div class="loot-gen-result" id="voy-itin-out"></div></div>' +
       '<div class="loot-gen-block"><div class="loot-gen-row">' +
         selectField("voy-milieu","Milieu",Object.keys(MILIEU_LISTS)) +
-        numField("voy-evt","Jet (1D10, événement)",1,10,1) +
-        '<button id="voy-evt-go">Générer</button>' +
+        '<button id="voy-evt-go">Tirer un événement</button>' +
       '</div><div class="loot-gen-result" id="voy-evt-out"></div></div>');
     document.getElementById("voy-carto-go").addEventListener("click", function(){
       var jet = clamp(document.getElementById("voy-carto").value,1,20);
       var n = bandLookup(PREVISION_BANDS, jet);
       result("voy-carto-out", n===0 ? "Aucune prévision possible." : (n+" prévision"+(n>1?"s":"")+"."));
     });
+    function tirerEvenements(n, milieu){
+      var t = [];
+      while (t.length < n) t.push(esc(pick(MILIEU_LISTS[milieu])));
+      return t.join(", ");
+    }
     document.getElementById("voy-itin-go").addEventListener("click", function(){
-      var jet = clamp(document.getElementById("voy-itin").value,1,6);
-      result("voy-itin-out", esc(ITINERAIRE_MAP[jet]) + ".");
+      var it = pick(ITINERAIRES), milieu = document.getElementById("voy-itin-milieu").value, lignes = [];
+      if (it[0]) lignes.push(it[0]+" cartographié"+(it[0]>1?"s":"")+" : <strong>"+tirerEvenements(it[0], milieu)+"</strong>");
+      if (it[1]) lignes.push(it[1]+" inexploré"+(it[1]>1?"s":"")+" : <strong>"+tirerEvenements(it[1], "Inexploré")+"</strong>");
+      result("voy-itin-out", lignes.join("<br>"));
     });
     document.getElementById("voy-evt-go").addEventListener("click", function(){
-      var jet = clamp(document.getElementById("voy-evt").value,1,10);
-      var milieu = document.getElementById("voy-milieu").value;
-      result("voy-evt-out", esc(MILIEU_LISTS[milieu][jet-1]));
+      result("voy-evt-out", "<strong>"+tirerEvenements(1, document.getElementById("voy-milieu").value)+"</strong>");
+    });
+  })();
+
+  // ---------- VIII.0 — Type de butin ----------
+  (function(){
+    var el = document.getElementById("gen-butin");
+    if (!el) return;
+    var TYPES = ["Pièces","Matériaux","Consommables","Armes","Armures","Accessoires","Recettes","Manuscrits"];
+    buildBox(el, "Type de butin",
+      '<div class="loot-gen-block"><div class="loot-gen-row">' +
+        TYPES.map(function(t,i){ return '<label><input type="checkbox" name="butin-type" value="'+i+'"> '+esc(t)+'</label>'; }).join("") +
+      '</div><div class="loot-gen-row"><button id="butin-go">Tirer parmi la sélection</button>' +
+      '</div><div class="loot-gen-result" id="butin-out"></div></div>');
+    document.getElementById("butin-go").addEventListener("click", function(){
+      var choix = [].slice.call(el.querySelectorAll('input[name="butin-type"]:checked'));
+      if (!choix.length){ result("butin-out", "Sélectionnez au moins un Type de butin."); return; }
+      var i = +pick(choix).value, sec = "sec-VIII-"+(i+1);
+      result("butin-out", "<strong>"+esc(TYPES[i])+"</strong> (<a class=\"ref\" href=\"#"+sec+"\" data-nav=\""+sec+"\">VIII."+(i+1)+"</a>)");
     });
   })();
 
@@ -4400,6 +4428,12 @@ table.tbl-jets td:nth-child(3){color:inherit; font-weight:inherit;}
         numField("ar-jet","Jet de Chance",1,20,10) + numField("ar-niv","Niveau",1,20,1) +
         '<button id="ar-go">Générer</button>' +
       '</div><div class="loot-gen-result" id="ar-out"></div></div>');
+    // Enchanté et Savant : la Statistique ou la Connaissance est tirée en même temps.
+    function affixe(a){
+      if (a === "Enchanté") return esc(a+" ("+pick(STAT_LIST)+")");
+      if (a === "Savant") return esc(a+" ("+pick(CONNAISSANCES)+")");
+      return esc(a);
+    }
     document.getElementById("ar-go").addEventListener("click", function(){
       var jet = clamp(document.getElementById("ar-jet").value,1,20);
       var niv = clamp(document.getElementById("ar-niv").value,1,20);
@@ -4407,8 +4441,8 @@ table.tbl-jets td:nth-child(3){color:inherit; font-weight:inherit;}
       if (tier === "rien"){ result("ar-out","Rien."); return; }
       var weapon = pick(WEAPON_LIST);
       var txt = esc(weapon);
-      if (tier === "arme1") txt += " — affixe : " + esc(pick(AFFIX_LIST));
-      if (tier === "arme2") txt += " — affixes : " + pickN(AFFIX_LIST,2).map(esc).join(", ");
+      if (tier === "arme1") txt += " — affixe : " + affixe(pick(AFFIX_LIST));
+      if (tier === "arme2") txt += " — affixes : " + pickN(AFFIX_LIST,2).map(affixe).join(", ");
       result("ar-out", "<strong>"+txt+"</strong>");
     });
   })();
