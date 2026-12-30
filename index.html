@@ -588,6 +588,9 @@ table.rule-table td:first-child,table.rule-table td:nth-child(3){font-weight:600
 @media (max-width:860px){.perso-new{min-height:140px;} .perso-acts{padding:0 8px 14px;} .perso-acts button{padding:8px 6px; font-size:.92rem;} .perso-head{margin:0 6px 16px;} .perso-tab{padding:6px 12px 8px;}}
 table.tbl-jets td:nth-child(n+2),table.tbl-jets tr.tbl-headrow th:nth-child(n+2){text-align:center;}
 table.tbl-jets td:nth-child(3){color:inherit; font-weight:inherit;}
+/* téléphone : les colonnes suivent la longueur des mots, aucun mot n'est coupé */
+@media (max-width:600px){table.rule-table{table-layout:auto;} table.rule-table col.col-label{width:auto;} table.rule-table td,table.rule-table th{overflow-wrap:break-word; padding-left:10px; padding-right:10px;}}
+@media (max-width:380px){table.rule-table td,table.rule-table th{padding-left:6px; padding-right:6px;}}
 @media (max-width:600px){table.tbl-jets td,table.tbl-jets tr.tbl-headrow th{padding:7px 6px;}}
 @media (prefers-reduced-motion:reduce){*{animation:none !important; transition:none !important;}}
 </style>
@@ -1367,8 +1370,8 @@ table.tbl-jets td:nth-child(3){color:inherit; font-weight:inherit;}
 <div class="term-block"><span class="term-label">INCONSCIENT</span> <span class="term-body">Ne peut plus rien faire. Survient automatiquement sous 10 PV.</span></div>
 <div class="term-block"><span class="term-label">À TERRE</span> <span class="term-body">Ne peut pas se déplacer ; -5 sur toute action impliquant un mouvement. Transformable en "Déséquilibré" pour 1 action courte, ou annulable pour 1 action longue. Interagir avec un adversaire À Terre ne termine pas automatiquement le tour du joueur.</span></div>
 <div class="term-block"><span class="term-label">DÉSÉQUILIBRÉ</span> <span class="term-body">Ne peut pas se déplacer ; -2 sur toute action impliquant un mouvement. Annulable pour 1 action courte. Interagir avec un adversaire Déséquilibré ne termine pas automatiquement le tour du joueur.</span></div>
-<div class="term-block"><span class="term-label">BLESSURE X</span> <span class="term-body">Perte de X PV à chaque fin de tour, jusqu'à la fin du combat ou un soin complet. Hors combat, l'effet s'applique immédiatement 2 fois.</span></div>
-<div class="term-block"><span class="term-label">SOIN X</span> <span class="term-body">Gain de X PV à chaque fin de tour, tant qu'aucune action longue n'est réalisée et qu'aucune interaction adverse n'est engagée. Survient notamment lors d'un jet de Soin (<a class="ref" href="#sec-IV-F" data-nav="sec-IV-F">IV.F</a>). Si la cible a un effet Blessure, X est retiré de ce dernier à la place. À la fin du combat, l'effet s'applique une dernière fois et se termine, sauf si la cible a joué le dernier tour. Hors combat, l'effet s'applique immédiatement 2 fois.</span></div>
+<div class="term-block"><span class="term-label">BLESSURE X</span> <span class="term-body">Perte de X PV à chaque fin de tour, jusqu'à la fin du combat ou un soin complet. Se cumule avec un effet Blessure déjà présent. Si la cible a un effet Soin, X est retiré de ce dernier à la place. Hors combat, l'effet s'applique immédiatement 2 fois.</span></div>
+<div class="term-block"><span class="term-label">SOIN X</span> <span class="term-body">Gain de X PV à chaque fin de tour, tant qu'aucune action longue n'est réalisée et qu'aucune interaction adverse n'est engagée. Survient notamment lors d'un jet de Soin (<a class="ref" href="#sec-IV-F" data-nav="sec-IV-F">IV.F</a>). Se cumule avec un effet Soin déjà présent. Si la cible a un effet Blessure, X est retiré de ce dernier à la place. À la fin du combat, l'effet s'applique une dernière fois et se termine, sauf si la cible a joué le dernier tour. Hors combat, l'effet s'applique immédiatement 2 fois.</span></div>
 <div class="term-block"><span class="term-label">RALENTI</span> <span class="term-body">Plus de déplacement en action courte ; les déplacements d'action longue deviennent équivalents à ceux d'une action courte habituelle.</span></div>
 <div class="term-block"><span class="term-label">FOLIE</span> <span class="term-body">Un ou plusieurs symptômes surviennent aléatoirement, à des moments imprévisibles (hallucination, perte de communication, actions impossibles, actions forcées). Un symptôme peut être stoppé par une action longue et un jet de Sérénité.</span></div></div>
 </details>
@@ -2729,7 +2732,7 @@ table.tbl-jets td:nth-child(3){color:inherit; font-weight:inherit;}
     <span class="ability-name">Déviation éclair</span>
     <span class="ability-meta">Actif — 4 Mana</span>
   </label>
-  <div class="ability-desc"><p>Réalisez un jet d'Aura lorsque vous êtes la cible d'une attaque.</p><ul class="palier-list"><li>Palier 1 : Vous subissez 20 + 1D10 dégâts ; regagnez 4 Mana.</li><li>Palier 2 : Vous subissez 10 dégâts.</li><li>Palier 3 : Dégâts ignorés ; action courte immédiate.</li></ul></div>
+  <div class="ability-desc"><p>Réalisez un jet d'Aura lorsque vous êtes la cible d'une attaque.</p><ul class="palier-list"><li>Palier 1 : Vous subissez 1D10 + 20 dégâts ; regagnez 4 Mana.</li><li>Palier 2 : Vous subissez 10 dégâts.</li><li>Palier 3 : Dégâts ignorés ; action courte immédiate.</li></ul></div>
 </div>
 <div class="ability-card" id="ab-ch-ix-le-nayra-meditation-regeneratrice">
   <label class="ability-head">
