@@ -282,6 +282,8 @@ table.rule-table td:nth-child(3){font-family:var(--mono); color:var(--accent-2);
   color:var(--text); font-size:.88rem; min-height:1.2em;
 }
 .loot-gen-result:empty{display:none;}
+.voy-prev:not(:first-child){margin-top:8px; padding-top:8px; border-top:1px solid var(--border);}
+.voy-prev ol{margin:4px 0 0; padding-left:1.6em;}
 
 .item-card{
   background:var(--surface-2); border:1px solid var(--border); border-radius:8px;
@@ -4329,34 +4331,30 @@ table.tbl-jets td:nth-child(3){color:inherit; font-weight:inherit;}
     buildBox(el, "Voyages",
       '<div class="loot-gen-block"><div class="loot-gen-row">' +
         numField("voy-carto","Jet de Cartographie",1,20,10) +
-        '<button id="voy-carto-go">Générer</button>' +
-      '</div><div class="loot-gen-result" id="voy-carto-out"></div></div>' +
-      '<div class="loot-gen-block"><div class="loot-gen-row">' +
-        selectField("voy-itin-milieu","Milieu",Object.keys(MILIEU_LISTS).filter(function(m){ return m !== "Inexploré"; })) +
-        '<button id="voy-itin-go">Tirer un itinéraire</button>' +
-      '</div><div class="loot-gen-result" id="voy-itin-out"></div></div>' +
-      '<div class="loot-gen-block"><div class="loot-gen-row">' +
-        selectField("voy-milieu","Milieu",Object.keys(MILIEU_LISTS)) +
-        '<button id="voy-evt-go">Tirer un événement</button>' +
-      '</div><div class="loot-gen-result" id="voy-evt-out"></div></div>');
-    document.getElementById("voy-carto-go").addEventListener("click", function(){
-      var jet = clamp(document.getElementById("voy-carto").value,1,20);
-      var n = bandLookup(PREVISION_BANDS, jet);
-      result("voy-carto-out", n===0 ? "Aucune prévision possible." : (n+" prévision"+(n>1?"s":"")+"."));
-    });
-    function tirerEvenements(n, milieu){
-      var t = [];
-      while (t.length < n) t.push(esc(pick(MILIEU_LISTS[milieu])));
-      return t.join(", ");
+        selectField("voy-milieu","Milieu",Object.keys(MILIEU_LISTS).filter(function(m){ return m !== "Inexploré"; })) +
+        '<button id="voy-go">Tirer les prévisions</button>' +
+      '</div><div class="loot-gen-result" id="voy-out"></div></div>');
+    // Une prévision : composition tirée au hasard, puis événements mélangés.
+    function prevision(milieu){
+      var it = pick(ITINERAIRES);
+      var carto = [], reste = MILIEU_LISTS[milieu].slice();
+      while (carto.length < it[0]) carto.push(reste.splice(Math.floor(Math.random()*reste.length),1)[0]);
+      var ev = carto.map(function(n){ return "<strong>"+esc(n)+"</strong>"; })
+        .concat(pickN(MILIEU_LISTS["Inexploré"], it[1]).map(function(n){ return "<strong>"+esc(n)+"</strong> <em>(inexploré)</em>"; }));
+      for (var i=ev.length-1;i>0;i--){
+        var k = Math.floor(Math.random()*(i+1)), t = ev[i]; ev[i] = ev[k]; ev[k] = t;
+      }
+      return ev;
     }
-    document.getElementById("voy-itin-go").addEventListener("click", function(){
-      var it = pick(ITINERAIRES), milieu = document.getElementById("voy-itin-milieu").value, lignes = [];
-      if (it[0]) lignes.push(it[0]+" cartographié"+(it[0]>1?"s":"")+" : <strong>"+tirerEvenements(it[0], milieu)+"</strong>");
-      if (it[1]) lignes.push(it[1]+" inexploré"+(it[1]>1?"s":"")+" : <strong>"+tirerEvenements(it[1], "Inexploré")+"</strong>");
-      result("voy-itin-out", lignes.join("<br>"));
-    });
-    document.getElementById("voy-evt-go").addEventListener("click", function(){
-      result("voy-evt-out", "<strong>"+tirerEvenements(1, document.getElementById("voy-milieu").value)+"</strong>");
+    document.getElementById("voy-go").addEventListener("click", function(){
+      var n = bandLookup(PREVISION_BANDS, clamp(document.getElementById("voy-carto").value,1,20));
+      var milieu = document.getElementById("voy-milieu").value, html = "";
+      for (var i=1;i<=n;i++){
+        html += '<div class="voy-prev"><div>Prévision '+i+'</div><ol><li>'+prevision(milieu).join("</li><li>")+'</li></ol></div>';
+      }
+      // Sans prévision, le MJ reçoit quand même l'itinéraire que le groupe va affronter.
+      if (!n) html = '<div>Aucune prévision possible.</div><div class="voy-prev"><div>Itinéraire caché aux joueurs</div><ol><li>'+prevision(milieu).join("</li><li>")+'</li></ol></div>';
+      result("voy-out", html);
     });
   })();
 
